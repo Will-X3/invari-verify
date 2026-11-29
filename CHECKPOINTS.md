@@ -65,6 +65,11 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v29 | package #0 1.27.0 admitted (platformHash `eb17d171dcb1...`) | `f7b0849e621553ec8306cf21426a08a9f6f5fade12ee09846af1004851526854` | 2026-11-27 19:26:58 |
 | `entity::6af9fe44012241e79c3718bf` | v30 | package #0 1.28.0 admitted (platformHash `b856c99be802...`) | `0ff6dc268c1b9bc7f1c7bc2bba0e6d23b99c6ecbbe98b5e75efe98d135716c79` | 2026-11-27 20:21:21 |
 | `entity::6af9fe44012241e79c3718bf` | v31 | package #0 1.29.0 admitted (platformHash `7089628e2fb5...`) | `18fc775dfac8eaacca8d010097d7fa9fa6503128faabecf83d5544f1d7fc987f` | 2026-11-27 22:25:14 |
+| `entity::6af9fe44012241e79c3718bf` | v32 | package #0 1.30.0 admitted (platformHash `ba4dbd853102...`) | `ab4452d0d437e5feeb03d71e51e27b10456e5d8cdbc1c6d4094b4397c27daa9a` | 2026-11-27 23:55:17 |
+| `entity::6af9fe44012241e79c3718bf` | v33 | package #0 1.31.0 admitted (platformHash `6a84183f3865...`) | `4b2ce29367be678be88e7a9ba72219769b0322775e8d17eb2bf847f5c38cf401` | 2026-11-28 22:07:36 |
+| `entity::6af9fe44012241e79c3718bf` | v34 | package #0 1.32.0 admitted (platformHash `30aeaaff27db...`) | `4d963cb7da6daf80fd48a1a1a3e8e4e2b06e6dcbd28c0193eb21d0b3f06913e3` | 2026-11-29 18:33:56 |
+| `entity::6af9fe44012241e79c3718bf` | v35 | package #0 1.33.0 admitted (platformHash `f69b9c9567bc...`) | `d0efb269ca5ab4eac0cecce46a6a4d82634ceda8cbec7b8eac0a69056bfc40b8` | 2026-11-29 20:08:41 |
+| `entity::6af9fe44012241e79c3718bf` | v36 | package #0 1.34.0 admitted (platformHash `b5fccbc95b42...`) | `0d1bf249c0260f51598979a0554b36b9c68b50317c65bbaa52a7fcf072c1184f` | 2026-11-29 20:49:44 |
 
 ## .Glyph files
 
@@ -91,3 +96,9 @@ versions before it can become authoritative. Published 2026-11-17; rows are only
 | `invari.glyph-grammar` | 1.7.0 | `cd80cd38f713bd7e3876e4ce51b4b2a37a83d813df53fb89737929adf62c92bb` | 1.6.0 | 2026-11-23 |
 | `invari.glyph-grammar` | 1.8.0 | `3b464ee76aec29c5c8307de9da8865b8cea119ea539850b6e3da78c3a2ef673a` | 1.7.0 | 2026-11-23 |
 | `invari.glyph-grammar` | 1.9.0 | `30be16966fdf39b42a26b554edd42ace9a3aa775474778aab56ada09e7523db8` | 1.8.0 | 2026-11-23 |
+| `invari.glyph-grammar` | 1.10.0 | `9b72774ffc58540a602bcc12714b13f9223e9bfbc7509a884846223dd381d253` | 1.9.0 | 2026-11-29 |
+| `invari.glyph-grammar` | 1.11.0 | `b64d72d8cadf7c9836ee024b3bd3f6cb3a1cc052c42d7f117a9ee960ccb46e23` | 1.10.0 | 2026-11-29 |
+| `invari.shared-isa` | 1.2.0 | `65eb8ad452781ebf3b8cf5c24077400f4e730421a67134757c4ef0565d981726` | 1.1.0 | 2026-11-29 |
+| `invari.frame-abi` | 3 | `79063950841e0e717a8f35e254eb11fc4d8cc8d68da929212090da070849f68e` | 2 | 2026-11-29 |
+| `invari.glyph-grammar` | 1.12.0 | `fa778d737d78eac16ee0ebf48aae75cdd8502af2ffddefd421f6d630458c37ff` | 1.11.0 | 2026-11-29 |
+| `invari.glyph-grammar` | 1.13.0 | `5ec6a47e0b2eb85ed0f85e800da772919729ddcd533477a240719e0fd01c34ea` | 1.12.0 | 2026-11-29 |

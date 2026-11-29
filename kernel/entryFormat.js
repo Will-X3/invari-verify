@@ -44,13 +44,40 @@
  *                             every v7 entry, so an auditor can tell, for
  *                             any entry, which platform rules it ran under.
  *
+ * v8 (grammar 1.12.0, 2026-11-29) adds, inside entryHash:
+ *   commitmentOps             what the entry did to the chain's commitments,
+ *                             as the kernel derived it ([] for none)
+ *   commitmentsHash           chained over every commitment op on the chain:
+ *                             kernel/commitments.js commitmentsHashOf
+ *                             (verifyChains recomputes the chain).
+ *
+ * v9 (grammar 1.13.0, 2026-11-29): the same fields; commitmentOps may also
+ * carry CURE { op, id, as } (a breached MUST's discharge or excuse after
+ * the lapse), and an OPEN may carry lapseEvent (the package's own name for
+ * the lapse). The lapse itself is an END (as BREACHED / EXPIRED) on a
+ * Commitment_Lapsed entry -- verifyChains checks it is nowhere else.
+ *
  * All are set by commitEntry from the receipt it finalizes, never by a
  * caller. This file has no dependencies so invari-verify carries the
  * same copy.
  */
 
-const ENTRY_FORMAT_VERSION = 7;
-const SUPPORTED_ENTRY_FORMATS = Object.freeze([4, 5, 6, 7]);
+const ENTRY_FORMAT_VERSION = 9;
+const SUPPORTED_ENTRY_FORMATS = Object.freeze([4, 5, 6, 7, 8, 9]);
+const COMMITMENT_OP_KEYS = Object.freeze({
+  OPEN: "bound,by,calendar,counterparty,disposition,holder,id,mode,op,until",
+  END: "as,id,late,op",
+});
+// v9: an OPEN with or without lapseEvent; CURE.
+const COMMITMENT_OP_KEYS_V9 = Object.freeze({
+  OPEN: Object.freeze([COMMITMENT_OP_KEYS.OPEN, "bound,by,calendar,counterparty,disposition,holder,id,lapseEvent,mode,op,until"]),
+  END: Object.freeze([COMMITMENT_OP_KEYS.END]),
+  CURE: Object.freeze(["as,id,op"]),
+});
+const ENDINGS = Object.freeze({
+  END: Object.freeze(["DISCHARGED", "SPENT", "EXCUSED", "BREACHED", "EXPIRED"]),
+  CURE: Object.freeze(["DISCHARGED", "EXCUSED"]),
+});
 const PLATFORM_POLICY_MODES = Object.freeze(["PACKAGE", "CODE_PRE_PACKAGE"]);
 const VERSION_RE = /^\d+\.\d+\.\d+$/;
 
@@ -148,6 +175,36 @@ function entryAnchorProblem(entry) {
   if (fmt >= 7) {
     const p = platformPolicyRefProblem(entry.platformPolicyRef);
     if (p) return `v7 entry: ${p}`;
+  }
+  if (fmt >= 8) {
+    const p = commitmentOpsProblem(entry.commitmentOps, fmt);
+    if (p) return `v${fmt} entry: ${p}`;
+    if (typeof entry.commitmentsHash !== "string" || !HEX64.test(entry.commitmentsHash))
+      return `v${fmt} entry without a valid commitmentsHash`;
+  }
+  return null;
+}
+
+/**
+ * Grammar 1.12.0 / 1.13.0: why an entry's commitmentOps is not well formed
+ * for its format (8: OPEN, END; 9: and CURE, OPEN.lapseEvent), or null.
+ */
+function commitmentOpsProblem(ops, fmt = ENTRY_FORMAT_VERSION) {
+  if (!Array.isArray(ops)) return "commitmentOps missing (an empty list when none)";
+  const allowed =
+    fmt >= 9
+      ? COMMITMENT_OP_KEYS_V9
+      : Object.fromEntries(Object.entries(COMMITMENT_OP_KEYS).map(([k, v]) => [k, [v]]));
+  for (const [i, o] of ops.entries()) {
+    if (!o || typeof o !== "object" || !allowed[o.op])
+      return `commitmentOps[${i}].op must be ${Object.keys(allowed).join(" or ")}`;
+    if (!allowed[o.op].includes(Object.keys(o).sort().join()))
+      return `commitmentOps[${i}] (${o.op}) must carry exactly ${allowed[o.op].join(" | ")}`;
+    if (typeof o.id !== "string" || !o.id) return `commitmentOps[${i}].id missing`;
+    if (fmt >= 9 && ENDINGS[o.op] && !ENDINGS[o.op].includes(o.as))
+      return `commitmentOps[${i}].as must be ${ENDINGS[o.op].join(", ")}`;
+    if (o.op === "OPEN" && !Number.isFinite(timeOf(o.until)))
+      return `commitmentOps[${i}].until is not an instant`;
   }
   return null;
 }
@@ -249,6 +306,9 @@ module.exports = {
   anchorMismatch,
   natureRefProblem,
   platformPolicyRefProblem,
+  commitmentOpsProblem,
+  COMMITMENT_OP_KEYS,
+  COMMITMENT_OP_KEYS_V9,
   PLATFORM_POLICY_MODES,
   timeOf,
 };
