@@ -70,6 +70,13 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v34 | package #0 1.32.0 admitted (platformHash `30aeaaff27db...`) | `4d963cb7da6daf80fd48a1a1a3e8e4e2b06e6dcbd28c0193eb21d0b3f06913e3` | 2026-11-29 18:33:56 |
 | `entity::6af9fe44012241e79c3718bf` | v35 | package #0 1.33.0 admitted (platformHash `f69b9c9567bc...`) | `d0efb269ca5ab4eac0cecce46a6a4d82634ceda8cbec7b8eac0a69056bfc40b8` | 2026-11-29 20:08:41 |
 | `entity::6af9fe44012241e79c3718bf` | v36 | package #0 1.34.0 admitted (platformHash `b5fccbc95b42...`) | `0d1bf249c0260f51598979a0554b36b9c68b50317c65bbaa52a7fcf072c1184f` | 2026-11-29 20:49:44 |
+| `entity::6af9fe44012241e79c3718bf` | v37 | package #0 1.35.0 admitted (platformHash `db7cb85b6a88...`) | `34224bcda6fc53ca178e392f61251a1a103b9eab7a0d4aafc9a6409eec97ef0f` | 2026-11-30 00:27:23 |
+| `entity::6af9fe44012241e79c3718bf` | v38 | package #0 1.36.0 admitted (platformHash `90b0e4e8d336...`) | `329c8d41ac9da38ee7fd3ce4297d3fa7ab3e3cfa3c20cbc7b4f6c1c7edd0801c` | 2026-12-01 20:59:12 |
+| `entity::6af9fe44012241e79c3718bf` | v39 | package #0 1.37.0 admitted (platformHash `093437c47db7...`) | `0db6212b134f3a53245d48fb13ab7b2207123cfb107085226eadad984fabd0ff` | 2026-12-01 21:37:18 |
+| `entity::6af9fe44012241e79c3718bf` | v40 | package #0 1.38.0 admitted (platformHash `9358cacd00f0...`) | `e9f91b43a5d660ecb2226cdd1556413961af908c89cdb4f137d18d98b7287da9` | 2026-12-01 22:25:52 |
+| `entity::6af9fe44012241e79c3718bf` | v41 | package #0 1.39.0 admitted (platformHash `1b3902b3b5b3...`) | `3e3c320c6295c8aa91bb3513c379bf0711cedc808a351c28f0a4d910ad62560c` | 2026-12-01 22:47:59 |
+| `entity::6af9fe44012241e79c3718bf` | v42 | package #0 1.40.0 admitted (platformHash `4d7769b32d71...`) | `15b153afa9917aa2eddcce4f52e0a8b74df5303c9d4500cd700d17b63a9e65e6` | 2026-12-01 22:57:11 |
+| `entity::6af9fe44012241e79c3718bf` | v43 | package #0 1.41.0 admitted (platformHash `12c1df0f9846...`) | `d289058325be63ddcd09d55e9be1a722ba86bfcd4d0b4e814d59d8b8b297425e` | 2026-12-01 23:18:06 |
 
 ## .Glyph files
 
@@ -102,3 +109,4 @@ versions before it can become authoritative. Published 2026-11-17; rows are only
 | `invari.frame-abi` | 3 | `79063950841e0e717a8f35e254eb11fc4d8cc8d68da929212090da070849f68e` | 2 | 2026-11-29 |
 | `invari.glyph-grammar` | 1.12.0 | `fa778d737d78eac16ee0ebf48aae75cdd8502af2ffddefd421f6d630458c37ff` | 1.11.0 | 2026-11-29 |
 | `invari.glyph-grammar` | 1.13.0 | `5ec6a47e0b2eb85ed0f85e800da772919729ddcd533477a240719e0fd01c34ea` | 1.12.0 | 2026-11-29 |
+| `invari.glyph-grammar` | 1.14.0 | `bdbb90ded5e875f078ad5a1667c07933792aed9cb5ae7ff06275d94d6b93c358` | 1.13.0 | 2026-12-01 |
