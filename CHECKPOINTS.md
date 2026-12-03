@@ -79,6 +79,7 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v43 | package #0 1.41.0 admitted (platformHash `12c1df0f9846...`) | `d289058325be63ddcd09d55e9be1a722ba86bfcd4d0b4e814d59d8b8b297425e` | 2026-12-01 23:18:06 |
 | `entity::6af9fe44012241e79c3718bf` | v44 | package #0 1.42.0 admitted (platformHash `3f92b27ea55b...`) | `fad7aaeb7284db2c1436e4ece0b9163bdf8fb02e6c6cd99b06f10db569cc1e71` | 2026-12-02 02:17:54 |
 | `entity::6af9fe44012241e79c3718bf` | v45 | package #0 1.43.0 admitted (platformHash `89a59983935a...`) | `7dc6d711750ae5c8897b0fc8349aec7555f2365abd4935a5c3e7b280d605d9d6` | 2026-12-02 03:41:16 |
+| `entity::6af9fe44012241e79c3718bf` | v46 | Chain_Export_Completed | `806beda7a4970129e76cd124e66bf4b53fb68155fd6967014195e735538b43ea` | 2026-12-03 20:01:03 |
 
 ## .Glyph files
 

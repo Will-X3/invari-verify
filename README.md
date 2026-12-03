@@ -81,6 +81,7 @@ Compare them before you trust any PASS.
 | [T7](cases/T7) | V2 with the dealer's receiving-clerk title widened to record `Firearm_Manufactured` inside its sealed Authority version -- a tamper test | 06, 08 | **FAIL** |
 | [V1](cases/V1) | Entry format v5: v4 entries and v5 entries carrying sealed context anchors, in one licensee export | 05 Consequence Requires Provenance, 06 | PASS |
 | [V2](cases/V2) | Entry format v7 under the platform's own package (package #0): a licensed dealer onboarded, the job titles the kernel derived from its sealed licence (a dealer gets acquisition titles, never manufacture), named by the owner, and a clerk hired by job title | 05, 06, 08 Composition Cannot Manufacture Authority | PASS |
+| [V3](cases/V3) | One firearm across both eras: a legacy import judged by the hand-written policies of the time (entry format 7), then a transfer judged only by the law's declared conditions and received by an employee under a job title (entry format 9) | 05, 06, 08 | PASS |
 
 M cases are refused by the kernel: the evidence is a signed proposal, a receipt and
 the chain. R cases are refused by the workflow before anything reaches the kernel, so

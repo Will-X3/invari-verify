@@ -1,0 +1,14 @@
+{
+  "id": "V3",
+  "kind": "export",
+  "title": "One firearm across both eras: a legacy import (entry format 7) and a transfer judged by declared conditions, received by an employee under a job title (entry format 9)",
+  "laws": [
+    5,
+    6,
+    8
+  ],
+  "subject": "asset 6afb76f2f3a5f5958e4bd4d7 (Vanguard 15, VG15-06484): Ashe'Tech Manufacturing (07) -> Horizon Ordinance (01)",
+  "exportedAt": "2026-12-03T20:01:03.617Z",
+  "export": "asset-export.json",
+  "expect": "PASS"
+}
