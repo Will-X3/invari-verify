@@ -77,6 +77,8 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v41 | package #0 1.39.0 admitted (platformHash `1b3902b3b5b3...`) | `3e3c320c6295c8aa91bb3513c379bf0711cedc808a351c28f0a4d910ad62560c` | 2026-12-01 22:47:59 |
 | `entity::6af9fe44012241e79c3718bf` | v42 | package #0 1.40.0 admitted (platformHash `4d7769b32d71...`) | `15b153afa9917aa2eddcce4f52e0a8b74df5303c9d4500cd700d17b63a9e65e6` | 2026-12-01 22:57:11 |
 | `entity::6af9fe44012241e79c3718bf` | v43 | package #0 1.41.0 admitted (platformHash `12c1df0f9846...`) | `d289058325be63ddcd09d55e9be1a722ba86bfcd4d0b4e814d59d8b8b297425e` | 2026-12-01 23:18:06 |
+| `entity::6af9fe44012241e79c3718bf` | v44 | package #0 1.42.0 admitted (platformHash `3f92b27ea55b...`) | `fad7aaeb7284db2c1436e4ece0b9163bdf8fb02e6c6cd99b06f10db569cc1e71` | 2026-12-02 02:17:54 |
+| `entity::6af9fe44012241e79c3718bf` | v45 | package #0 1.43.0 admitted (platformHash `89a59983935a...`) | `7dc6d711750ae5c8897b0fc8349aec7555f2365abd4935a5c3e7b280d605d9d6` | 2026-12-02 03:41:16 |
 
 ## .Glyph files
 
