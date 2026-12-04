@@ -80,6 +80,10 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v44 | package #0 1.42.0 admitted (platformHash `3f92b27ea55b...`) | `fad7aaeb7284db2c1436e4ece0b9163bdf8fb02e6c6cd99b06f10db569cc1e71` | 2026-12-02 02:17:54 |
 | `entity::6af9fe44012241e79c3718bf` | v45 | package #0 1.43.0 admitted (platformHash `89a59983935a...`) | `7dc6d711750ae5c8897b0fc8349aec7555f2365abd4935a5c3e7b280d605d9d6` | 2026-12-02 03:41:16 |
 | `entity::6af9fe44012241e79c3718bf` | v46 | Chain_Export_Completed | `806beda7a4970129e76cd124e66bf4b53fb68155fd6967014195e735538b43ea` | 2026-12-03 20:01:03 |
+| `entity::6af9fe44012241e79c3718bf` | v47 | package #0 1.44.0 admitted (platformHash `42f9c5916666...`) | `71430ffd84f7f93d325986009023750f3ce13877d9f1d95001132876494dc1ff` | 2026-12-04 21:09:18 |
+| `entity::6af9fe44012241e79c3718bf` | v48 | package #0 1.45.0 admitted (platformHash `9b7dcee20f80...`) | `278ca4858133d0119498eb4fcfde9c9c1fcbd8cdcf93c1d7f0b03412ec690bcc` | 2026-12-04 22:08:50 |
+| `entity::6af9fe44012241e79c3718bf` | v49 | package #0 1.46.0 admitted (platformHash `1a216cf4d976...`) | `ee2c6f458b16293c5a5ca65b7414905a6a75943ce6da86ceebee69eba0f45cde` | 2026-12-04 22:58:27 |
+| `entity::6af9fe44012241e79c3718bf` | v50 | Package_Affirmed: `fedwire_transfer` 1.1.0, the second domain's Capability package (natureBundleHash `6fe3d1982a2c...`) | `5d06637de8fb9875534a9d7c04fed8a2ac4967e40b70626aad80dea7f702a31b` | 2026-12-04 22:58:55 |
 
 ## .Glyph files
 
