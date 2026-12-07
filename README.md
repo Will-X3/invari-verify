@@ -35,6 +35,7 @@ T4      FAIL       FAIL     as expected
 T5      FAIL       FAIL     as expected
 T6      FAIL       FAIL     as expected
 T7      FAIL       FAIL     as expected
+T8      FAIL       FAIL     as expected
 V1      PASS       PASS     as expected
 V2      PASS       PASS     as expected
 
@@ -79,9 +80,11 @@ Compare them before you trust any PASS.
 | [T5](cases/T5) | A2 with the newest affirmation removed and every root recomputed -- the chain still looks whole; the sealed gate reads catch it | 02, 06 | **FAIL** |
 | [T6](cases/T6) | A3 with the withdrawal removed and every root recomputed -- a withdrawn judgment brought back | 06 | **FAIL** |
 | [T7](cases/T7) | V2 with the dealer's receiving-clerk title widened to record `Firearm_Manufactured` inside its sealed Authority version -- a tamper test | 06, 08 | **FAIL** |
+| [T8](cases/T8) | V4 with the beneficiary's payment rewritten from $250,000 to $25,000, the roots left as they were -- a tamper test | 05, 06 | **FAIL** |
 | [V1](cases/V1) | Entry format v5: v4 entries and v5 entries carrying sealed context anchors, in one licensee export | 05 Consequence Requires Provenance, 06 | PASS |
 | [V2](cases/V2) | Entry format v7 under the platform's own package (package #0): a licensed dealer onboarded, the job titles the kernel derived from its sealed licence (a dealer gets acquisition titles, never manufacture), named by the owner, and a clerk hired by job title | 05, 06, 08 Composition Cannot Manufacture Authority | PASS |
 | [V3](cases/V3) | One firearm across both eras: a legacy import judged by the hand-written policies of the time (entry format 7), then a transfer judged only by the law's declared conditions and received by an employee under a job title (entry format 9) | 05, 06, 08 | PASS |
+| [V4](cases/V4) | The first Fedwire wire in production: a second regulated domain, with no domain code -- the beneficiary's bank receives, accepts, pays and notifies, each step answered in the act by its officer under the bank's own Authority version; the kernel derives and discharges the Article 4A deadlines (entry format 9, `fedwire_transfer` 1.3.0) | 03, 05, 06 | PASS |
 
 M cases are refused by the kernel: the evidence is a signed proposal, a receipt and
 the chain. R cases are refused by the workflow before anything reaches the kernel, so

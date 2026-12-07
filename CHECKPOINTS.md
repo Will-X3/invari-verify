@@ -84,6 +84,12 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v48 | package #0 1.45.0 admitted (platformHash `9b7dcee20f80...`) | `278ca4858133d0119498eb4fcfde9c9c1fcbd8cdcf93c1d7f0b03412ec690bcc` | 2026-12-04 22:08:50 |
 | `entity::6af9fe44012241e79c3718bf` | v49 | package #0 1.46.0 admitted (platformHash `1a216cf4d976...`) | `ee2c6f458b16293c5a5ca65b7414905a6a75943ce6da86ceebee69eba0f45cde` | 2026-12-04 22:58:27 |
 | `entity::6af9fe44012241e79c3718bf` | v50 | Package_Affirmed: `fedwire_transfer` 1.1.0, the second domain's Capability package (natureBundleHash `6fe3d1982a2c...`) | `5d06637de8fb9875534a9d7c04fed8a2ac4967e40b70626aad80dea7f702a31b` | 2026-12-04 22:58:55 |
+| `entity::6af9fe44012241e79c3718bf` | v51 | Package_Affirmed: `fedwire_transfer` 1.2.0 | `8b6ba50479b7e51e5e111d2fba89d0f8c3ac95761fa3dfd14362b7d85e39bc31` | 2026-12-05 23:13:48 |
+| `entity::6af9fe44012241e79c3718bf` | v52 | Package_Affirmed: `b2b_transfer` 2.16.0 | `2ed6fdab30b7736c6a548a6d598538c57edb2df7561480c388a6709372a5a5e8` | 2026-12-05 23:13:52 |
+| `entity::6af9fe44012241e79c3718bf` | v53 | Package_Affirmed: `fedwire_transfer` 1.3.0 | `dcc2b3bc3275c46ef5cf363edba97b35d56a845aef3018c97208254b6e680ca4` | 2026-12-06 00:30:40 |
+| `entity::6af9fe44012241e79c3718bf` | v54 | Package_Affirmed: `b2b_transfer` 2.17.0 | `3fd0e2ad07ff98717a803c86b7166062505f3f821dd9370104bff16dc722f508` | 2026-12-06 00:30:42 |
+| `entity::6af9fe44012241e79c3718bf` | v55 | Package_Affirmed: `fedwire_transfer` 1.4.0 | `9b2b9a96d59d5046bf74038810d6dddd9d604fa86464e3dc8c9b30b5a8ec6e87` | 2026-12-06 00:55:26 |
+| `entity::6af9fe44012241e79c3718bf` | v56 | Chain_Export_Completed: the beneficiary bank's record of the first production wire (`6b1714ee06c29b11778a7cba`) -- case V4's published head | `f0d3d44e58a6744b85ea8ba7550d493b8e0dd2571eb92395a3a3c1f1c537f826` | 2026-12-07 20:20:57 |
 
 ## .Glyph files
 
