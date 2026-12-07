@@ -1,0 +1,10 @@
+{
+  "id": "V4",
+  "title": "The first Fedwire wire in production: the beneficiary's bank receives, accepts, pays and notifies, each step answered in the act",
+  "kind": "export",
+  "export": "asset-export.json",
+  "requireSigned": {
+    "affirmationArtifacts": 4
+  },
+  "expect": "PASS"
+}

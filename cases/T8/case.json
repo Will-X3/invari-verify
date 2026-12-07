@@ -1,0 +1,10 @@
+{
+  "id": "T8",
+  "title": "V4 with the beneficiary's payment rewritten from $250,000 to $25,000 -- a tamper test",
+  "kind": "export",
+  "export": "asset-export.json",
+  "requireSigned": {
+    "affirmationArtifacts": 4
+  },
+  "expect": "FAIL"
+}

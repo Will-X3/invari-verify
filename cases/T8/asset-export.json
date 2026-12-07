@@ -1,0 +1,1154 @@
+{
+  "exportMetadata": {
+    "version": "3.3.0",
+    "exportedAt": "2026-12-07T20:20:57.749Z",
+    "exportedBy": {
+      "invariId": "PLT-FE3C165F",
+      "role": "Platform_ComplianceOfficer",
+      "rateLimitExempt": true
+    },
+    "subject": {
+      "type": "asset",
+      "id": "6b1714ee06c29b11778a7cba",
+      "displayName": "finance order · uetr dd86679c-537f-4002-9df9-d831a0dfbd41",
+      "entityId": "6b14adf2f449111f75256f4c",
+      "entityType": null
+    },
+    "exportPath": "PLATFORM",
+    "billing": null,
+    "auditChain": "entity::6af9fe44012241e79c3718bf",
+    "sections": {
+      "assetChain": true,
+      "exportRecord": true,
+      "affirmationArtifacts": true
+    },
+    "masterRootHash": "ae53080bd424f61b8359983ef40f2f9c171ee4917860455c8005706494ab5db7",
+    "verification": {
+      "algorithm": "SHA-256 (entry hashes and roots); Ed25519 (entry signatures)",
+      "hashChainFormatVersion": 4,
+      "signingKeys": {
+        "k-2026-09": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAtOBsh1EjS7KgXXiFKBwZkf3/38f0GdewpP941KJa2B8=\n-----END PUBLIC KEY-----\n"
+      },
+      "instructions": [
+        "1. Sections: a LEDGER section is any object with rootHash and an entries array of ledger entries; a RECORD section is any object with rootHash and a records (or assets) array. Each has its own rootHash -- verify independently.",
+        "2. Ledger section rootHash = SHA-256 of its entries' entryHash values concatenated, in the order listed. Record section rootHash = SHA-256(JSON.stringify(records)); asset snapshots: SHA-256(JSON.stringify(assets)).",
+        "3. Recompute each ledger entry's entryHash: SHA-256 of the text 'invari.kos.ledger.entry.v4', a newline, then the canonical form of the entry without _id, entryHash and entrySignature (sorted keys; ObjectIds and dates appear as single-key $oid / $date objects and encode exactly as written).",
+        "4. Verify each entrySignature (Ed25519, base64) over the 32 raw bytes of entryHash with Invari's published public key for signingKeyId.",
+        "5. Chains: group entries by assetId, sort by version; versions must be contiguous and each previousEntryHash must equal the prior entry's entryHash. A chain may begin after v1 -- a firearm received from another licensee, or the exportRecord on Invari's ledger -- and its first previousEntryHash then points to an entry outside this file (join it with the previous holder's export).",
+        "6. masterRootHash = SHA-256 of every ledger section's rootHash followed by every record section's rootHash, each group in the order the sections appear in this file (kernel/tools/verifyExport.js applies this rule).",
+        "7. Signed records: a record in affirmationArtifacts or enforcementLog with sealFormatVersion 2 (3 for a chained affirmation) verifies like a ledger entry -- SHA-256 of its domain ('invari.kos.affirmation.record.v1' or 'invari.kos.enforcement.record.v1'), a newline, then the canonical form of the record without _id, entryHash and entrySignature; then its entrySignature with the published key for signingKeyId. A record without sealFormatVersion was written under an older, unsigned formula and verifies only by that (kernel/tools/verifyExport.js reports it as legacy).",
+        "8. Affirmation chains (3.3.0): a record with sealFormatVersion 3 verifies as in 7 and is also a link in its subject's chain (assetId). Group by assetId, sort by chainSequence: numbered 1..n with no gap, each previousRecordHash equal to the prior record's entryHash (null on the first), one subjectType, createdAt never decreasing, and every RETRACT naming an earlier AFFIRM of the same nodeRef. This file carries the whole chain of every subject a ledger entry cites; a cited affirmation must be its gate's latest record at the citing entry's eventTimestamp."
+      ],
+      "note": "Ledger entries and signed records verify with only Invari's public key; no Invari infrastructure is required."
+    },
+    "exportEntryHash": "f0d3d44e58a6744b85ea8ba7550d493b8e0dd2571eb92395a3a3c1f1c537f826",
+    "exportEntryVersion": 56
+  },
+  "assetChain": {
+    "rootHash": "7c07d7d86cd8951d7b850c70c016f2dbda7d5434114a0544a8758ae8fb3f5858",
+    "entryCount": 4,
+    "entries": [
+      {
+        "_id": {
+          "$oid": "6b1714ee06c29b11778a7cd2"
+        },
+        "assetId": "6b1714ee06c29b11778a7cba",
+        "coreBookInstanceId": {
+          "$oid": "6b14adf2f449111f75256f4e"
+        },
+        "tenantContext": {
+          "type": "FinancialInstitution",
+          "tenantId": {
+            "$oid": "6b14adf2f449111f75256f4c"
+          }
+        },
+        "version": 1,
+        "previousEntryHash": null,
+        "entryHash": "85da1b5113f422c9b4b70c47e321760ecc478183f7ea86abc78dcc175a69ff3c",
+        "entrySignature": "x12/bCdv5AlGiWuDgK6qcIp/PYH6SfA6/9MNg6ud2tB67k/GdnUBOA6E2qNJ4QcWKTQfmU/C1RswLQ5RmM+sDQ==",
+        "signingKeyId": "k-2026-09",
+        "hashChainFormatVersion": 4,
+        "entryFormatVersion": 9,
+        "commitmentOps": [
+          {
+            "op": "OPEN",
+            "id": "c.accept_or_lapse",
+            "mode": "MAY",
+            "holder": {
+              "entityId": "6b14adf2f449111f75256f4c",
+              "entityType": "FinancialInstitution"
+            },
+            "counterparty": {
+              "entityId": "6b14a53450d5ecf26066a8a9",
+              "entityType": "FinancialInstitution"
+            },
+            "bound": null,
+            "until": "2026-12-15T00:00:00.000Z",
+            "calendar": {
+              "id": "fedwire-ftbd",
+              "version": "1.0.0",
+              "hash": "6a56c87c5c848eb543653651128909d9e75816ea1d5a2a54078646203459bb93"
+            },
+            "disposition": "EXPIRED",
+            "by": {
+              "bundleId": "fedwire_transfer",
+              "version": "1.3.0"
+            },
+            "lapseEvent": "Payment_Order_Cancelled_By_Law"
+          }
+        ],
+        "commitmentsHash": "8e84e7ddcd009424aca70eebf18feb5778ff634cba334dd39da515cfbf620de7",
+        "contextBundleHash": "87452890ec78b007a9bbe9a2564ef4da3e759103b836caf246a6149c523a96e2",
+        "contextSnapshotTimestamp": {
+          "$date": "2026-12-07T20:19:58.387Z"
+        },
+        "epoch": 0,
+        "receiptId": "rcpt_2b5077c2fcf44d2aacd535083a97d967",
+        "policyBundleHash": "b0ebecfdf858afc7e6745e13e33cd70f3f79830b34fc3db7b240d3ff30496bf5",
+        "authorityBundleHash": "30e0e9b0d790a7c1c7808cf367a96341b0d1b7815d32e10c22f3cbab2aaa12ee",
+        "natureBundleHash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62",
+        "natureBundleRef": {
+          "bundleId": "fedwire_transfer",
+          "version": "1.3.0",
+          "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+        },
+        "platformPolicyRef": {
+          "mode": "PACKAGE",
+          "version": "1.46.0",
+          "platformHash": "1a216cf4d976408057df8ce224857e0554279a3fd57787956c123d991f1dadbd"
+        },
+        "resolutionConstant": "STRICT",
+        "eventType": "Payment_Order_Received",
+        "eventTimestamp": {
+          "$date": "2026-12-07T20:19:58.387Z"
+        },
+        "entryReason": "Payment order received by this bank (UCC 4A-106)",
+        "regulatoryAuthority": {
+          "authorityType": "FRB",
+          "licenseNumber": "321720580",
+          "entityName": "Obsidian Credit Union",
+          "role": "FinancialInstitution"
+        },
+        "custodyState": {
+          "legalCustodian": {
+            "entityType": "FinancialInstitution",
+            "entityId": {
+              "$oid": "6b14adf2f449111f75256f4c"
+            }
+          },
+          "physicalCustodian": null
+        },
+        "eventProvenance": "EXPLICIT",
+        "assertedBy": "HUMAN",
+        "isFinalAfterDisposition": false,
+        "actor": {
+          "actorInvariId": "INV-F626CEB6",
+          "actorDisplayName": {
+            "pdRef": "pd_d4edfd24-090b-4dc1-a91c-c0e1e78ff9a3",
+            "pdCommit": "8af79a7b8e68c2042d29bb0d8e3444ceb8207f8a29d8aebaeda1933739f7464d"
+          },
+          "actionRole": "Entity_Employee",
+          "authorityContext": {
+            "regulator": "FRB",
+            "entityType": "FinancialInstitution"
+          }
+        },
+        "actorType": "Human",
+        "complianceOutcome": {},
+        "policyExecutionTrace": [
+          {
+            "capability": "kernel.subjectOwner",
+            "policyFile": "kernel/subjectOwner.js",
+            "policyVersion": "1.0.0",
+            "policyHash": null,
+            "phase": "validateBeforeWrite",
+            "result": "PASSED",
+            "reason": null,
+            "ledgerReads": [
+              {
+                "kind": "asset",
+                "assetId": "6b1714ee06c29b11778a7cba",
+                "found": true,
+                "digest": "ecce8f2d47e83c056ad5fc69f655c8f1ba9eae91b41c172902a3c756dbc8e05a"
+              }
+            ]
+          },
+          {
+            "capability": "glyph.roles",
+            "policyFile": "kernel/conditionRoles.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "c6d6605747bfa8ec28a844180ccbc349ac656fe8ba0ab6b7e6d1371f37e6f8ca",
+            "phase": "glyphRoles",
+            "result": "PASSED",
+            "reason": "roles acquired, originated, shipped bound through BOUND_VERSION (finance)"
+          },
+          {
+            "capability": "glyph.commitments",
+            "policyFile": "kernel/commitments.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "3eaaaa64864846526b013009cdb4308f2c6e785a36e28a371b7e3d9b8b367a5e",
+            "phase": "normalizeEvent",
+            "result": "MODIFIED",
+            "reason": "OPEN c.accept_or_lapse"
+          },
+          {
+            "capability": "glyph.conditions",
+            "policyFile": "kernel/conditions.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "3c9223b58259136680bdf0cf78c1c05da8639aa668d516764750b3d5f8e7e67e",
+            "phase": "glyphConditions",
+            "result": "PASSED",
+            "reason": "judged by: none (law: fedwire_transfer@1.3.0)"
+          },
+          {
+            "capability": "isa.stateGate",
+            "policyFile": "policies/isa/isaStateTable.js",
+            "policyVersion": "1.0.0",
+            "policyHash": "af50a1bab613689228192d9a017b85641d40edeadc6cb3f3102f91c86cc066ff",
+            "phase": "isaStateGate",
+            "result": "PASSED",
+            "reason": null
+          }
+        ],
+        "evidenceRefs": [
+          {
+            "$oid": "6b1714ee06c29b11778a7ccf"
+          }
+        ],
+        "gateReads": {
+          "subjectType": "ASSET",
+          "subjectId": "6b1714ee06c29b11778a7cba",
+          "bundleRef": {
+            "bundleId": "fedwire_transfer",
+            "version": "1.3.0",
+            "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+          },
+          "chainHead": {
+            "chainSequence": 1,
+            "entryHash": "60b5170494fdb88e889a2b7296b743c630f41edc674df0498ad7229a5320480e"
+          },
+          "inAct": true,
+          "gates": [
+            {
+              "nodeRef": "fw.4a_106.a",
+              "recordId": {
+                "$oid": "6b1714ee06c29b11778a7ccf"
+              },
+              "chainSequence": 1,
+              "entryHash": "60b5170494fdb88e889a2b7296b743c630f41edc674df0498ad7229a5320480e"
+            }
+          ]
+        },
+        "authorityRef": {
+          "basis": "AUTHORITY_PACKAGE",
+          "entityId": "6b14adf2f449111f75256f4c",
+          "version": "1.0.0",
+          "authorityHash": "11254bb443d9ae0d947c9685ffa9c3a6b7183276fb3895f48155387e116302d8",
+          "binding": {
+            "kind": "ROOT",
+            "slot": "authorized_officer",
+            "jobTitle": null
+          },
+          "platformRulesVersion": "0.9.0"
+        },
+        "metadata": {
+          "uetr": "dd86679c-537f-4002-9df9-d831a0dfbd41",
+          "amount": 250000,
+          "paymentDate": "2026-12-07",
+          "sender": {
+            "entityId": "6b14a53450d5ecf26066a8a9",
+            "entityType": "FinancialInstitution"
+          },
+          "receivingBank": {
+            "entityId": "6b14adf2f449111f75256f4c",
+            "entityType": "FinancialInstitution"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b1714f106c29b11778a7d0f"
+        },
+        "assetId": "6b1714ee06c29b11778a7cba",
+        "coreBookInstanceId": {
+          "$oid": "6b14adf2f449111f75256f4e"
+        },
+        "tenantContext": {
+          "type": "FinancialInstitution",
+          "tenantId": {
+            "$oid": "6b14adf2f449111f75256f4c"
+          }
+        },
+        "version": 2,
+        "previousEntryHash": "85da1b5113f422c9b4b70c47e321760ecc478183f7ea86abc78dcc175a69ff3c",
+        "entryHash": "55db7171f08f12cb8e574d87f9c8b7890486c5f2e5a1283cdc9bc126123f22d8",
+        "entrySignature": "+AXiwC0CwSwfs9R5tgCeC4D1wSWxInG2NzMhNzNOKldMFUmt+YC3m2h5Q0V7pyFlHFKrclZLvh45h32/lBr8DA==",
+        "signingKeyId": "k-2026-09",
+        "hashChainFormatVersion": 4,
+        "entryFormatVersion": 9,
+        "commitmentOps": [
+          {
+            "op": "END",
+            "id": "c.accept_or_lapse",
+            "as": "SPENT",
+            "late": false
+          },
+          {
+            "op": "OPEN",
+            "id": "c.pay_beneficiary",
+            "mode": "MUST",
+            "holder": {
+              "entityId": "6b14adf2f449111f75256f4c",
+              "entityType": "FinancialInstitution"
+            },
+            "counterparty": {
+              "entityId": "demo-beneficiary-account"
+            },
+            "bound": 250000,
+            "until": "2026-12-08T00:00:00.000Z",
+            "calendar": {
+              "id": "fedwire-ftbd",
+              "version": "1.0.0",
+              "hash": "6a56c87c5c848eb543653651128909d9e75816ea1d5a2a54078646203459bb93"
+            },
+            "disposition": "BREACHED",
+            "by": {
+              "bundleId": "fedwire_transfer",
+              "version": "1.3.0"
+            },
+            "lapseEvent": "Beneficiary_Not_Paid"
+          },
+          {
+            "op": "OPEN",
+            "id": "c.notify_beneficiary",
+            "mode": "MUST",
+            "holder": {
+              "entityId": "6b14adf2f449111f75256f4c",
+              "entityType": "FinancialInstitution"
+            },
+            "counterparty": {
+              "entityId": "demo-beneficiary-account"
+            },
+            "bound": null,
+            "until": "2026-12-09T05:00:00.000Z",
+            "calendar": {
+              "id": "fedwire-ftbd",
+              "version": "1.0.0",
+              "hash": "6a56c87c5c848eb543653651128909d9e75816ea1d5a2a54078646203459bb93"
+            },
+            "disposition": "BREACHED",
+            "by": {
+              "bundleId": "fedwire_transfer",
+              "version": "1.3.0"
+            },
+            "lapseEvent": "Beneficiary_Not_Notified"
+          }
+        ],
+        "commitmentsHash": "3e9218f874100ffa3594d456f98c03570060660322612a6d3df228742fedef14",
+        "contextBundleHash": "87452890ec78b007a9bbe9a2564ef4da3e759103b836caf246a6149c523a96e2",
+        "contextSnapshotTimestamp": {
+          "$date": "2026-12-07T20:20:01.041Z"
+        },
+        "epoch": 0,
+        "receiptId": "rcpt_4451f3f1553c43ccaa8ac979be94e401",
+        "policyBundleHash": "74a94d082627a82bf017ec442fff7f4742b855c2c114d50c75526a4611f36882",
+        "authorityBundleHash": "30e0e9b0d790a7c1c7808cf367a96341b0d1b7815d32e10c22f3cbab2aaa12ee",
+        "natureBundleHash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62",
+        "natureBundleRef": {
+          "bundleId": "fedwire_transfer",
+          "version": "1.3.0",
+          "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+        },
+        "platformPolicyRef": {
+          "mode": "PACKAGE",
+          "version": "1.46.0",
+          "platformHash": "1a216cf4d976408057df8ce224857e0554279a3fd57787956c123d991f1dadbd"
+        },
+        "resolutionConstant": "STRICT",
+        "eventType": "Payment_Order_Accepted",
+        "eventTimestamp": {
+          "$date": "2026-12-07T20:20:01.041Z"
+        },
+        "entryReason": "Payment order accepted by the beneficiary's bank (UCC 4A-209(b))",
+        "regulatoryAuthority": {
+          "authorityType": "FRB",
+          "licenseNumber": "321720580",
+          "entityName": "Obsidian Credit Union",
+          "role": "FinancialInstitution"
+        },
+        "custodyState": {
+          "legalCustodian": {
+            "entityType": "FinancialInstitution",
+            "entityId": {
+              "$oid": "6b14adf2f449111f75256f4c"
+            }
+          },
+          "physicalCustodian": null
+        },
+        "eventProvenance": "EXPLICIT",
+        "assertedBy": "HUMAN",
+        "isFinalAfterDisposition": false,
+        "actor": {
+          "actorInvariId": "INV-F626CEB6",
+          "actorDisplayName": {
+            "pdRef": "pd_bc731ff8-f7ea-43d7-ab0c-4758c5e4b30a",
+            "pdCommit": "6fa04e5344aa87619a4f2126d95619d3261a64a23887bfa09e39a5b34a16e722"
+          },
+          "actionRole": "Entity_Employee",
+          "authorityContext": {
+            "regulator": "FRB",
+            "entityType": "FinancialInstitution"
+          }
+        },
+        "actorType": "Human",
+        "complianceOutcome": {},
+        "policyExecutionTrace": [
+          {
+            "capability": "glyph.roles",
+            "policyFile": "kernel/conditionRoles.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "c6d6605747bfa8ec28a844180ccbc349ac656fe8ba0ab6b7e6d1371f37e6f8ca",
+            "phase": "glyphRoles",
+            "result": "PASSED",
+            "reason": "roles acquired, originated, shipped bound through BOUND_VERSION (finance)"
+          },
+          {
+            "capability": "glyph.commitments",
+            "policyFile": "kernel/commitments.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "173159531d811bca226156be59ed8c4a0c54eb4b68bbe579e50661d93ed82814",
+            "phase": "normalizeEvent",
+            "result": "MODIFIED",
+            "reason": "END c.accept_or_lapse SPENT, OPEN c.pay_beneficiary, OPEN c.notify_beneficiary"
+          },
+          {
+            "capability": "glyph.conditions",
+            "policyFile": "kernel/conditions.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "3c9223b58259136680bdf0cf78c1c05da8639aa668d516764750b3d5f8e7e67e",
+            "phase": "glyphConditions",
+            "result": "PASSED",
+            "reason": "judged by: none (law: fedwire_transfer@1.3.0)"
+          },
+          {
+            "capability": "isa.stateGate",
+            "policyFile": "policies/isa/isaStateTable.js",
+            "policyVersion": "1.0.0",
+            "policyHash": "af50a1bab613689228192d9a017b85641d40edeadc6cb3f3102f91c86cc066ff",
+            "phase": "isaStateGate",
+            "result": "PASSED",
+            "reason": null
+          }
+        ],
+        "evidenceRefs": [
+          {
+            "$oid": "6b1714f106c29b11778a7d0c"
+          }
+        ],
+        "gateReads": {
+          "subjectType": "ASSET",
+          "subjectId": "6b1714ee06c29b11778a7cba",
+          "bundleRef": {
+            "bundleId": "fedwire_transfer",
+            "version": "1.3.0",
+            "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+          },
+          "chainHead": {
+            "chainSequence": 2,
+            "entryHash": "8a39ada17fe863f841ee3787670c944689a4560deabe12ba40112dfa69623963"
+          },
+          "inAct": true,
+          "gates": [
+            {
+              "nodeRef": "fw.4a_209.b",
+              "recordId": {
+                "$oid": "6b1714f106c29b11778a7d0c"
+              },
+              "chainSequence": 2,
+              "entryHash": "8a39ada17fe863f841ee3787670c944689a4560deabe12ba40112dfa69623963"
+            }
+          ]
+        },
+        "authorityRef": {
+          "basis": "AUTHORITY_PACKAGE",
+          "entityId": "6b14adf2f449111f75256f4c",
+          "version": "1.0.0",
+          "authorityHash": "11254bb443d9ae0d947c9685ffa9c3a6b7183276fb3895f48155387e116302d8",
+          "binding": {
+            "kind": "ROOT",
+            "slot": "authorized_officer",
+            "jobTitle": null
+          },
+          "platformRulesVersion": "0.9.0"
+        },
+        "metadata": {
+          "uetr": "dd86679c-537f-4002-9df9-d831a0dfbd41",
+          "amount": 250000,
+          "paymentDate": "2026-12-07",
+          "acceptedAt": "2026-12-07",
+          "toAccount": true,
+          "beneficiaryBank": {
+            "entityId": "6b14adf2f449111f75256f4c",
+            "entityType": "FinancialInstitution"
+          },
+          "beneficiary": {
+            "entityId": "demo-beneficiary-account"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b1714f406c29b11778a7d50"
+        },
+        "assetId": "6b1714ee06c29b11778a7cba",
+        "coreBookInstanceId": {
+          "$oid": "6b14adf2f449111f75256f4e"
+        },
+        "tenantContext": {
+          "type": "FinancialInstitution",
+          "tenantId": {
+            "$oid": "6b14adf2f449111f75256f4c"
+          }
+        },
+        "version": 3,
+        "previousEntryHash": "55db7171f08f12cb8e574d87f9c8b7890486c5f2e5a1283cdc9bc126123f22d8",
+        "entryHash": "f0aa04df93ce1c505e0689c33da37faf4ebe6a2750db97d09868c41389201420",
+        "entrySignature": "wbmpbiLnNxonsZvRGTnlfvCeZuxIg8hqk3Cn6iB/KqGNwQf+VCunfNdlf7n/2Qil8wpkFjWUwW64t6BIQCUTAg==",
+        "signingKeyId": "k-2026-09",
+        "hashChainFormatVersion": 4,
+        "entryFormatVersion": 9,
+        "commitmentOps": [
+          {
+            "op": "END",
+            "id": "c.pay_beneficiary",
+            "as": "DISCHARGED",
+            "late": false
+          }
+        ],
+        "commitmentsHash": "ef2bf2a89894288e29746782ecc2df68a107871322ecfed49437f8b7a018ea20",
+        "contextBundleHash": "87452890ec78b007a9bbe9a2564ef4da3e759103b836caf246a6149c523a96e2",
+        "contextSnapshotTimestamp": {
+          "$date": "2026-12-07T20:20:04.000Z"
+        },
+        "epoch": 0,
+        "receiptId": "rcpt_8fbcf4760ecd49f1896d3c64b8fedb74",
+        "policyBundleHash": "a5011e84643d99a874c3363dafc45d04681b345ee9cc3e6bffe0501ed4c05049",
+        "authorityBundleHash": "30e0e9b0d790a7c1c7808cf367a96341b0d1b7815d32e10c22f3cbab2aaa12ee",
+        "natureBundleHash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62",
+        "natureBundleRef": {
+          "bundleId": "fedwire_transfer",
+          "version": "1.3.0",
+          "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+        },
+        "platformPolicyRef": {
+          "mode": "PACKAGE",
+          "version": "1.46.0",
+          "platformHash": "1a216cf4d976408057df8ce224857e0554279a3fd57787956c123d991f1dadbd"
+        },
+        "resolutionConstant": "STRICT",
+        "eventType": "Beneficiary_Paid",
+        "eventTimestamp": {
+          "$date": "2026-12-07T20:20:04.000Z"
+        },
+        "entryReason": "Beneficiary paid by the beneficiary's bank (UCC 4A-405(a))",
+        "regulatoryAuthority": {
+          "authorityType": "FRB",
+          "licenseNumber": "321720580",
+          "entityName": "Obsidian Credit Union",
+          "role": "FinancialInstitution"
+        },
+        "custodyState": {
+          "legalCustodian": {
+            "entityType": "FinancialInstitution",
+            "entityId": {
+              "$oid": "6b14adf2f449111f75256f4c"
+            }
+          },
+          "physicalCustodian": null
+        },
+        "eventProvenance": "EXPLICIT",
+        "assertedBy": "HUMAN",
+        "isFinalAfterDisposition": false,
+        "actor": {
+          "actorInvariId": "INV-F626CEB6",
+          "actorDisplayName": {
+            "pdRef": "pd_f731d942-0aa3-4dd9-917f-7bf981bf2c0f",
+            "pdCommit": "74bf54bdedb87ecebc6968ca42ab2c2ebcbae0617c400a2831904273e4304d37"
+          },
+          "actionRole": "Entity_Employee",
+          "authorityContext": {
+            "regulator": "FRB",
+            "entityType": "FinancialInstitution"
+          }
+        },
+        "actorType": "Human",
+        "complianceOutcome": {},
+        "policyExecutionTrace": [
+          {
+            "capability": "glyph.roles",
+            "policyFile": "kernel/conditionRoles.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "c6d6605747bfa8ec28a844180ccbc349ac656fe8ba0ab6b7e6d1371f37e6f8ca",
+            "phase": "glyphRoles",
+            "result": "PASSED",
+            "reason": "roles acquired, originated, shipped bound through BOUND_VERSION (finance)"
+          },
+          {
+            "capability": "glyph.commitments",
+            "policyFile": "kernel/commitments.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "ffc999a2b5eca7e8602f92f7f4ba83d113ac7308fd402e665a79febd672c068c",
+            "phase": "normalizeEvent",
+            "result": "MODIFIED",
+            "reason": "END c.pay_beneficiary DISCHARGED"
+          },
+          {
+            "capability": "glyph.conditions",
+            "policyFile": "kernel/conditions.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "3c9223b58259136680bdf0cf78c1c05da8639aa668d516764750b3d5f8e7e67e",
+            "phase": "glyphConditions",
+            "result": "PASSED",
+            "reason": "judged by: none (law: fedwire_transfer@1.3.0)"
+          },
+          {
+            "capability": "isa.stateGate",
+            "policyFile": "policies/isa/isaStateTable.js",
+            "policyVersion": "1.0.0",
+            "policyHash": "af50a1bab613689228192d9a017b85641d40edeadc6cb3f3102f91c86cc066ff",
+            "phase": "isaStateGate",
+            "result": "PASSED",
+            "reason": null
+          }
+        ],
+        "evidenceRefs": [
+          {
+            "$oid": "6b1714f406c29b11778a7d4d"
+          }
+        ],
+        "gateReads": {
+          "subjectType": "ASSET",
+          "subjectId": "6b1714ee06c29b11778a7cba",
+          "bundleRef": {
+            "bundleId": "fedwire_transfer",
+            "version": "1.3.0",
+            "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+          },
+          "chainHead": {
+            "chainSequence": 3,
+            "entryHash": "8cd3f40f2a1893aca1cb00363cae7960ec6baae26c6818ee4b5fca027e82391a"
+          },
+          "inAct": true,
+          "gates": [
+            {
+              "nodeRef": "fw.4a_405.a",
+              "recordId": {
+                "$oid": "6b1714f406c29b11778a7d4d"
+              },
+              "chainSequence": 3,
+              "entryHash": "8cd3f40f2a1893aca1cb00363cae7960ec6baae26c6818ee4b5fca027e82391a"
+            }
+          ]
+        },
+        "authorityRef": {
+          "basis": "AUTHORITY_PACKAGE",
+          "entityId": "6b14adf2f449111f75256f4c",
+          "version": "1.0.0",
+          "authorityHash": "11254bb443d9ae0d947c9685ffa9c3a6b7183276fb3895f48155387e116302d8",
+          "binding": {
+            "kind": "ROOT",
+            "slot": "authorized_officer",
+            "jobTitle": null
+          },
+          "platformRulesVersion": "0.9.0"
+        },
+        "metadata": {
+          "uetr": "dd86679c-537f-4002-9df9-d831a0dfbd41",
+          "amount": 25000,
+          "beneficiary": {
+            "entityId": "demo-beneficiary-account"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "6b1714f606c29b11778a7d8e"
+        },
+        "assetId": "6b1714ee06c29b11778a7cba",
+        "coreBookInstanceId": {
+          "$oid": "6b14adf2f449111f75256f4e"
+        },
+        "tenantContext": {
+          "type": "FinancialInstitution",
+          "tenantId": {
+            "$oid": "6b14adf2f449111f75256f4c"
+          }
+        },
+        "version": 4,
+        "previousEntryHash": "f0aa04df93ce1c505e0689c33da37faf4ebe6a2750db97d09868c41389201420",
+        "entryHash": "bc68ec06293fbe1ba4579d4c5aeae94819f7dc0b92529943c14fb6f07139fa19",
+        "entrySignature": "dG5bUyXSb5PmaGf5kuRpOOU8Urekht71dHUgiyjPv0q+qwGxdsUZkJfK3gYEEWynmZ5H1hdxJqY6BFtqalv+Cg==",
+        "signingKeyId": "k-2026-09",
+        "hashChainFormatVersion": 4,
+        "entryFormatVersion": 9,
+        "commitmentOps": [
+          {
+            "op": "END",
+            "id": "c.notify_beneficiary",
+            "as": "DISCHARGED",
+            "late": false
+          }
+        ],
+        "commitmentsHash": "5f5d0b7075060c74ba1486ce965a6f9cc0bf303cccac68b6ac443d3b905c3a83",
+        "contextBundleHash": "87452890ec78b007a9bbe9a2564ef4da3e759103b836caf246a6149c523a96e2",
+        "contextSnapshotTimestamp": {
+          "$date": "2026-12-07T20:20:06.059Z"
+        },
+        "epoch": 0,
+        "receiptId": "rcpt_4c2cbc460b3c4c86b983875061c94783",
+        "policyBundleHash": "88e05b6f5d965d8ee2eb93df6283fee72e7c4e7547a0139ed8d164a440aad10f",
+        "authorityBundleHash": "30e0e9b0d790a7c1c7808cf367a96341b0d1b7815d32e10c22f3cbab2aaa12ee",
+        "natureBundleHash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62",
+        "natureBundleRef": {
+          "bundleId": "fedwire_transfer",
+          "version": "1.3.0",
+          "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+        },
+        "platformPolicyRef": {
+          "mode": "PACKAGE",
+          "version": "1.46.0",
+          "platformHash": "1a216cf4d976408057df8ce224857e0554279a3fd57787956c123d991f1dadbd"
+        },
+        "resolutionConstant": "STRICT",
+        "eventType": "Beneficiary_Notified",
+        "eventTimestamp": {
+          "$date": "2026-12-07T20:20:06.059Z"
+        },
+        "entryReason": "Beneficiary notified of receipt of the order (UCC 4A-404(b))",
+        "regulatoryAuthority": {
+          "authorityType": "FRB",
+          "licenseNumber": "321720580",
+          "entityName": "Obsidian Credit Union",
+          "role": "FinancialInstitution"
+        },
+        "custodyState": {
+          "legalCustodian": {
+            "entityType": "FinancialInstitution",
+            "entityId": {
+              "$oid": "6b14adf2f449111f75256f4c"
+            }
+          },
+          "physicalCustodian": null
+        },
+        "eventProvenance": "EXPLICIT",
+        "assertedBy": "HUMAN",
+        "isFinalAfterDisposition": false,
+        "actor": {
+          "actorInvariId": "INV-F626CEB6",
+          "actorDisplayName": {
+            "pdRef": "pd_9737743e-481e-4903-bd7a-e0efd3931ee5",
+            "pdCommit": "3ce78093f49f70a6a8dfc2dbf01dbdaddefc27e055e93be8717e92ef662d9736"
+          },
+          "actionRole": "Entity_Employee",
+          "authorityContext": {
+            "regulator": "FRB",
+            "entityType": "FinancialInstitution"
+          }
+        },
+        "actorType": "Human",
+        "complianceOutcome": {},
+        "policyExecutionTrace": [
+          {
+            "capability": "glyph.roles",
+            "policyFile": "kernel/conditionRoles.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "c6d6605747bfa8ec28a844180ccbc349ac656fe8ba0ab6b7e6d1371f37e6f8ca",
+            "phase": "glyphRoles",
+            "result": "PASSED",
+            "reason": "roles acquired, originated, shipped bound through BOUND_VERSION (finance)"
+          },
+          {
+            "capability": "glyph.commitments",
+            "policyFile": "kernel/commitments.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "172d178c41d1585dff57ba2343cf9f80dd078ba9482d4c04e29cd4e5be5d7fee",
+            "phase": "normalizeEvent",
+            "result": "MODIFIED",
+            "reason": "END c.notify_beneficiary DISCHARGED"
+          },
+          {
+            "capability": "glyph.conditions",
+            "policyFile": "kernel/conditions.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "3c9223b58259136680bdf0cf78c1c05da8639aa668d516764750b3d5f8e7e67e",
+            "phase": "glyphConditions",
+            "result": "PASSED",
+            "reason": "judged by: none (law: fedwire_transfer@1.3.0)"
+          },
+          {
+            "capability": "isa.stateGate",
+            "policyFile": "policies/isa/isaStateTable.js",
+            "policyVersion": "1.0.0",
+            "policyHash": "af50a1bab613689228192d9a017b85641d40edeadc6cb3f3102f91c86cc066ff",
+            "phase": "isaStateGate",
+            "result": "PASSED",
+            "reason": null
+          }
+        ],
+        "evidenceRefs": [
+          {
+            "$oid": "6b1714f606c29b11778a7d8b"
+          }
+        ],
+        "gateReads": {
+          "subjectType": "ASSET",
+          "subjectId": "6b1714ee06c29b11778a7cba",
+          "bundleRef": {
+            "bundleId": "fedwire_transfer",
+            "version": "1.3.0",
+            "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+          },
+          "chainHead": {
+            "chainSequence": 4,
+            "entryHash": "c6d5544641775aadda4a04557a55c2b3fae4818257bfd3f5d770d733caffeab4"
+          },
+          "inAct": true,
+          "gates": [
+            {
+              "nodeRef": "fw.4a_404.b",
+              "recordId": {
+                "$oid": "6b1714f606c29b11778a7d8b"
+              },
+              "chainSequence": 4,
+              "entryHash": "c6d5544641775aadda4a04557a55c2b3fae4818257bfd3f5d770d733caffeab4"
+            }
+          ]
+        },
+        "authorityRef": {
+          "basis": "AUTHORITY_PACKAGE",
+          "entityId": "6b14adf2f449111f75256f4c",
+          "version": "1.0.0",
+          "authorityHash": "11254bb443d9ae0d947c9685ffa9c3a6b7183276fb3895f48155387e116302d8",
+          "binding": {
+            "kind": "ROOT",
+            "slot": "authorized_officer",
+            "jobTitle": null
+          },
+          "platformRulesVersion": "0.9.0"
+        },
+        "metadata": {
+          "uetr": "dd86679c-537f-4002-9df9-d831a0dfbd41",
+          "beneficiary": {
+            "entityId": "demo-beneficiary-account"
+          }
+        }
+      }
+    ]
+  },
+  "exportRecord": {
+    "rootHash": "4d06a72808395c5a68920fd79a55074db49c8a6cb5c3ca5375f06a63093529bb",
+    "entryCount": 1,
+    "entries": [
+      {
+        "assetId": "entity::6af9fe44012241e79c3718bf",
+        "coreBookInstanceId": {
+          "$oid": "6af9fe44012241e79c3718c1"
+        },
+        "tenantContext": {
+          "type": "Platform",
+          "tenantId": {
+            "$oid": "6af9fe44012241e79c3718bf"
+          }
+        },
+        "version": 56,
+        "previousEntryHash": "9b2b9a96d59d5046bf74038810d6dddd9d604fa86464e3dc8c9b30b5a8ec6e87",
+        "entryHash": "f0d3d44e58a6744b85ea8ba7550d493b8e0dd2571eb92395a3a3c1f1c537f826",
+        "entrySignature": "qUNq618E7FEkXnpVrLqXOwIaNHW/mYEs66kXEpNyxJZqCAX3NB9CoznNXRsQ6l74W9x+/bybLoTOuExKOhJ0Bg==",
+        "signingKeyId": "k-2026-09",
+        "hashChainFormatVersion": 4,
+        "entryFormatVersion": 9,
+        "commitmentOps": [],
+        "commitmentsHash": "be6d9556f2529ddf01f0b254203663a6e78b8f212a4910a4bce74e16dba8f188",
+        "contextBundleHash": "2a7224fa96518f7049418ce38d960cc22061c88d9c490d7bf96eda950efd87d9",
+        "contextSnapshotTimestamp": {
+          "$date": "2026-12-07T20:20:57.513Z"
+        },
+        "epoch": 0,
+        "receiptId": "rcpt_2d7019258ac74373b3e57351e368f9aa",
+        "policyBundleHash": "96ac3a888ba59a9708897f0740b1b9c34a0c9644b5078a509df25282299cbed0",
+        "authorityBundleHash": "f1733250dea21810be8333f6e2cbbb6178f3c2523280f2454e90187ec6a89fe8",
+        "natureBundleHash": null,
+        "natureBundleRef": null,
+        "platformPolicyRef": {
+          "mode": "PACKAGE",
+          "version": "1.46.0",
+          "platformHash": "1a216cf4d976408057df8ce224857e0554279a3fd57787956c123d991f1dadbd"
+        },
+        "resolutionConstant": "STRICT",
+        "eventType": "Chain_Export_Completed",
+        "eventTimestamp": {
+          "$date": "2026-12-07T20:20:57.513Z"
+        },
+        "entryReason": "Platform chain export (asset 6b1714ee06c29b11778a7cba) — PLATFORM path — by PLT-FE3C165F",
+        "regulatoryAuthority": {},
+        "custodyState": {
+          "legalCustodian": {
+            "entityType": "Platform",
+            "entityId": {
+              "$oid": "6af9fe44012241e79c3718bf"
+            }
+          },
+          "physicalCustodian": {
+            "entityType": "Platform",
+            "entityId": {
+              "$oid": "6af9fe44012241e79c3718bf"
+            }
+          }
+        },
+        "eventProvenance": "EXPLICIT",
+        "assertedBy": "HUMAN",
+        "isFinalAfterDisposition": false,
+        "actor": {
+          "actorInvariId": "PLT-FE3C165F",
+          "actorDisplayName": {
+            "pdRef": "pd_326223a3-be15-4d77-a8c5-1b9cf192fae1",
+            "pdCommit": "dd5860310b9756a222db8e7da41d6b6edf36d07c98864f2f45d4485616105b6d"
+          },
+          "actionRole": "Platform_ComplianceOfficer"
+        },
+        "actorType": "Human",
+        "complianceOutcome": {},
+        "policyExecutionTrace": [
+          {
+            "capability": "glyph.roles",
+            "policyFile": "kernel/conditionRoles.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "0c3ef75b6da0ea539a1847807f70b9f849f7260034d649d20018992aa016b410",
+            "phase": "glyphRoles",
+            "result": "PASSED",
+            "reason": "roles acquired, originated, shipped bound through REGISTRY_ALL_DOMAINS"
+          },
+          {
+            "capability": "lifecycle.chainExport",
+            "policyFile": "lifecycle.chainExport",
+            "policyVersion": "4.0.0",
+            "policyHash": "46c990be8b881f2fe25c4b4e10eac3d1cad388f876c1236abf726d89d13bd04f",
+            "phase": "validateBeforeWrite",
+            "result": "PASSED",
+            "reason": null
+          },
+          {
+            "capability": "glyph.conditions",
+            "policyFile": "kernel/conditions.js",
+            "policyVersion": "1.10.0",
+            "policyHash": "b1ddc042c6ae43eff252e7308a4d0b9b273b1c0bf26df1e74c76d6e9f383ffaa",
+            "phase": "glyphConditions",
+            "result": "PASSED",
+            "reason": "judged by: cond.chain_export_human, cond.chain_export_human_asserted, cond.chain_export_actor_named, cond.chain_export_path_known, cond.chain_export_platform_path_platform_book, cond.chain_export_platform_book_platform_path"
+          }
+        ],
+        "evidenceRefs": [],
+        "metadata": {
+          "rootHash": "7c07d7d86cd8951d7b850c70c016f2dbda7d5434114a0544a8758ae8fb3f5858",
+          "chainLength": 4,
+          "assetId": "6b1714ee06c29b11778a7cba",
+          "subjectType": "asset",
+          "subjectId": "6b1714ee06c29b11778a7cba",
+          "subjectEntityId": "6b14adf2f449111f75256f4c",
+          "exportPath": "PLATFORM",
+          "exportPrice": null,
+          "paidExportCount": null,
+          "evidenceRef": null,
+          "subpoenaStatus": null,
+          "affirmationArtifactsCount": 4,
+          "exportedByInvariId": "PLT-FE3C165F",
+          "exportedByRole": "Platform_ComplianceOfficer",
+          "rateLimitExempt": true,
+          "writtenToChain": "entity::6af9fe44012241e79c3718bf",
+          "exportPolicyVersion": "lifecycle.chainExport@4.0.0"
+        },
+        "_id": {
+          "$oid": "6b17152938bf66495f42a3b1"
+        }
+      }
+    ]
+  },
+  "affirmationArtifacts": {
+    "rootHash": "e24fbee704ca95202d70845d918d599483ff8aa66b5990860742167faf8c4204",
+    "recordCount": 4,
+    "records": [
+      {
+        "_id": {
+          "$oid": "6b1714ee06c29b11778a7ccf"
+        },
+        "assetId": "6b1714ee06c29b11778a7cba",
+        "subjectType": "ASSET",
+        "chainSequence": 1,
+        "previousRecordHash": null,
+        "nodeRef": "fw.4a_106.a",
+        "natureBundleHash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62",
+        "natureBundleRef": {
+          "bundleId": "fedwire_transfer",
+          "version": "1.3.0",
+          "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+        },
+        "prompt": "Did this bank receive the payment order at the time recorded, determined as section 4A-106(a) provides -- an order received after the bank's cut-off time treated as received at the opening of its next funds-transfer business day?",
+        "response": "AFFIRM",
+        "actor": {
+          "invariId": "INV-F626CEB6",
+          "actionRole": "authorized_officer",
+          "authorityContext": null
+        },
+        "evidenceRefs": [],
+        "inAct": {
+          "eventType": "Payment_Order_Received",
+          "slot": "authorized_officer",
+          "jobTitle": null
+        },
+        "sealFormatVersion": 3,
+        "signingKeyId": "k-2026-09",
+        "createdAt": {
+          "$date": "2026-12-07T20:19:58.387Z"
+        },
+        "isImmutable": true,
+        "coreBookInstanceId": {
+          "$oid": "6b14adf2f449111f75256f4e"
+        },
+        "orderId": null,
+        "form4473Id": null,
+        "nicsCheckId": null,
+        "entryHash": "60b5170494fdb88e889a2b7296b743c630f41edc674df0498ad7229a5320480e",
+        "entrySignature": "q0Ubfxir++YikJViUth6K10B8+0GsJ7SVLpkDqhUb2T4RGxX81/iNmiDhcMpKPz1sq+Q+bVFWNxW5loDhuUBBA=="
+      },
+      {
+        "_id": {
+          "$oid": "6b1714f106c29b11778a7d0c"
+        },
+        "assetId": "6b1714ee06c29b11778a7cba",
+        "subjectType": "ASSET",
+        "chainSequence": 2,
+        "previousRecordHash": "60b5170494fdb88e889a2b7296b743c630f41edc674df0498ad7229a5320480e",
+        "nodeRef": "fw.4a_209.b",
+        "natureBundleHash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62",
+        "natureBundleRef": {
+          "bundleId": "fedwire_transfer",
+          "version": "1.3.0",
+          "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+        },
+        "prompt": "Has this bank, as the beneficiary's bank, accepted the payment order at the earliest of the times section 4A-209(b) states?",
+        "response": "AFFIRM",
+        "actor": {
+          "invariId": "INV-F626CEB6",
+          "actionRole": "authorized_officer",
+          "authorityContext": null
+        },
+        "evidenceRefs": [],
+        "inAct": {
+          "eventType": "Payment_Order_Accepted",
+          "slot": "authorized_officer",
+          "jobTitle": null
+        },
+        "sealFormatVersion": 3,
+        "signingKeyId": "k-2026-09",
+        "createdAt": {
+          "$date": "2026-12-07T20:20:01.041Z"
+        },
+        "isImmutable": true,
+        "coreBookInstanceId": {
+          "$oid": "6b14adf2f449111f75256f4e"
+        },
+        "orderId": null,
+        "form4473Id": null,
+        "nicsCheckId": null,
+        "entryHash": "8a39ada17fe863f841ee3787670c944689a4560deabe12ba40112dfa69623963",
+        "entrySignature": "pujWG4Go+FCeDwrpeZyIpOmqGsUBD84ZDOf9XRXlTHttWnmd8h1ihBIytBYYqh4tX8u25wo21Djrew5yfWmdCw=="
+      },
+      {
+        "_id": {
+          "$oid": "6b1714f406c29b11778a7d4d"
+        },
+        "assetId": "6b1714ee06c29b11778a7cba",
+        "subjectType": "ASSET",
+        "chainSequence": 3,
+        "previousRecordHash": "8a39ada17fe863f841ee3787670c944689a4560deabe12ba40112dfa69623963",
+        "nodeRef": "fw.4a_405.a",
+        "natureBundleHash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62",
+        "natureBundleRef": {
+          "bundleId": "fedwire_transfer",
+          "version": "1.3.0",
+          "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+        },
+        "prompt": "Has this bank paid the beneficiary of the payment order, at the time section 4A-405(a) states for a credit to the beneficiary's account?",
+        "response": "AFFIRM",
+        "actor": {
+          "invariId": "INV-F626CEB6",
+          "actionRole": "authorized_officer",
+          "authorityContext": null
+        },
+        "evidenceRefs": [],
+        "inAct": {
+          "eventType": "Beneficiary_Paid",
+          "slot": "authorized_officer",
+          "jobTitle": null
+        },
+        "sealFormatVersion": 3,
+        "signingKeyId": "k-2026-09",
+        "createdAt": {
+          "$date": "2026-12-07T20:20:04.000Z"
+        },
+        "isImmutable": true,
+        "coreBookInstanceId": {
+          "$oid": "6b14adf2f449111f75256f4e"
+        },
+        "orderId": null,
+        "form4473Id": null,
+        "nicsCheckId": null,
+        "entryHash": "8cd3f40f2a1893aca1cb00363cae7960ec6baae26c6818ee4b5fca027e82391a",
+        "entrySignature": "ss2/DvTdV3qDv9H3Ojp8Ec3HFphGUNBSM8dVFOc1ge41/iAQUB4G48kabVRoaj23XmH1UyvyjmJAs9XH+tIFDg=="
+      },
+      {
+        "_id": {
+          "$oid": "6b1714f606c29b11778a7d8b"
+        },
+        "assetId": "6b1714ee06c29b11778a7cba",
+        "subjectType": "ASSET",
+        "chainSequence": 4,
+        "previousRecordHash": "8cd3f40f2a1893aca1cb00363cae7960ec6baae26c6818ee4b5fca027e82391a",
+        "nodeRef": "fw.4a_404.b",
+        "natureBundleHash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62",
+        "natureBundleRef": {
+          "bundleId": "fedwire_transfer",
+          "version": "1.3.0",
+          "hash": "dac3049e08799cd2a9827494bff1b922559c430d087e20f4c06b0681b8747c62"
+        },
+        "prompt": "Has this bank notified the beneficiary of receipt of the order, as section 4A-404(b) requires of a payment order that instructs payment to the beneficiary's account?",
+        "response": "AFFIRM",
+        "actor": {
+          "invariId": "INV-F626CEB6",
+          "actionRole": "authorized_officer",
+          "authorityContext": null
+        },
+        "evidenceRefs": [],
+        "inAct": {
+          "eventType": "Beneficiary_Notified",
+          "slot": "authorized_officer",
+          "jobTitle": null
+        },
+        "sealFormatVersion": 3,
+        "signingKeyId": "k-2026-09",
+        "createdAt": {
+          "$date": "2026-12-07T20:20:06.059Z"
+        },
+        "isImmutable": true,
+        "coreBookInstanceId": {
+          "$oid": "6b14adf2f449111f75256f4e"
+        },
+        "orderId": null,
+        "form4473Id": null,
+        "nicsCheckId": null,
+        "entryHash": "c6d5544641775aadda4a04557a55c2b3fae4818257bfd3f5d770d733caffeab4",
+        "entrySignature": "2y5ttM7qHQnBN7Qmo5fjw95KOphfGzwtdYD5OYcxm5/C3rCcVyqbMsdVPvavVLj96qAoEBa8+FCJmAC4njsMBA=="
+      }
+    ]
+  }
+}
