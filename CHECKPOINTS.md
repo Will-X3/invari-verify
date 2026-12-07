@@ -17,6 +17,7 @@ Git history timestamps every line in this file. Never edit a published row -- ad
 | A2 | `entity::6af141abfd9c9a28ce26d730` | v5 (the export's own record) | `a1b9ea41dc92990061eceb433198204633787db73e66aa7b2cda0203e5117411` | -- (accepted act; onboarding 2026-11-09 03:44:43) | After the export, with the evidence (2026-11-09) |
 | A3 | `entity::6af13ae1061a867dcfe13324` | v5 (the export's own record) | `a34c3489b5bbb859c5691fe07d620d9461bf55cd88e9af82ae566210417f6378` | -- (accepted act; onboarding 2026-11-09 03:15:45) | After the export, with the evidence (2026-11-09) |
 | V2 | `entity::6afa1a9d2e98d85fe889ddf3` | v8 (entry format 7, the export's own record) | `aa9535794803455f100b3f8afc3a2306e0af113c1c7fa4c87653dbf53e262158` | -- (accepted act; onboarding 2026-11-15) | After the export, with the evidence (2026-11-15) |
+| V6 | `6b173ec179eb744f1e189348` | v4 (entry format 9) | `00dcf9ca43714632ef71e5fb6bd0aedb1244314cb02db9fef639d095dac354b0` | -- (accepted act, 2026-12-07 23:21:39) | After the export, with the evidence (2026-12-07) |
 
 M1-M6 are refusals from before this file existed, so their heads were published
 after the fact. From the next new refusal on, the head hash is added here at the
@@ -90,6 +91,7 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v54 | Package_Affirmed: `b2b_transfer` 2.17.0 | `3fd0e2ad07ff98717a803c86b7166062505f3f821dd9370104bff16dc722f508` | 2026-12-06 00:30:42 |
 | `entity::6af9fe44012241e79c3718bf` | v55 | Package_Affirmed: `fedwire_transfer` 1.4.0 | `9b2b9a96d59d5046bf74038810d6dddd9d604fa86464e3dc8c9b30b5a8ec6e87` | 2026-12-06 00:55:26 |
 | `entity::6af9fe44012241e79c3718bf` | v56 | Chain_Export_Completed: the beneficiary bank's record of the first production wire (`6b1714ee06c29b11778a7cba`) -- case V4's published head | `f0d3d44e58a6744b85ea8ba7550d493b8e0dd2571eb92395a3a3c1f1c537f826` | 2026-12-07 20:20:57 |
+| `entity::6af9fe44012241e79c3718bf` | v57 | Chain_Export_Completed: the first wire recorded through the screens (`6b173ec179eb744f1e189348`) -- case V6 | `c6c0cd4e31791e6b7afac6682dcdd9c27f32c12accf3e5c42695def35da3036e` | 2026-12-07 23:30:47 |
 
 ## .Glyph files
 

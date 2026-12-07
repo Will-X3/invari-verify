@@ -38,6 +38,7 @@ T7      FAIL       FAIL     as expected
 T8      FAIL       FAIL     as expected
 V1      PASS       PASS     as expected
 V2      PASS       PASS     as expected
+V6      PASS       PASS     as expected
 
 ALL CASES AS EXPECTED
 ```
@@ -85,6 +86,7 @@ Compare them before you trust any PASS.
 | [V2](cases/V2) | Entry format v7 under the platform's own package (package #0): a licensed dealer onboarded, the job titles the kernel derived from its sealed licence (a dealer gets acquisition titles, never manufacture), named by the owner, and a clerk hired by job title | 05, 06, 08 Composition Cannot Manufacture Authority | PASS |
 | [V3](cases/V3) | One firearm across both eras: a legacy import judged by the hand-written policies of the time (entry format 7), then a transfer judged only by the law's declared conditions and received by an employee under a job title (entry format 9) | 05, 06, 08 | PASS |
 | [V4](cases/V4) | The first Fedwire wire in production: a second regulated domain, with no domain code -- the beneficiary's bank receives, accepts, pays and notifies, each step answered in the act by its officer under the bank's own Authority version; the kernel derives and discharges the Article 4A deadlines (entry format 9, `fedwire_transfer` 1.3.0) | 03, 05, 06 | PASS |
+| [V6](cases/V6) | The first wire recorded through the screens: the beneficiary's bank opens its record and receives, accepts, pays and notifies in the dashboard, each form drawn from the law's declarations and each step answered in the act; the kernel decides at commit (`fedwire_transfer` 1.3.0) | 03, 05, 06 | PASS |
 
 M cases are refused by the kernel: the evidence is a signed proposal, a receipt and
 the chain. R cases are refused by the workflow before anything reaches the kernel, so
