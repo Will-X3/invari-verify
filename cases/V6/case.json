@@ -1,0 +1,10 @@
+{
+  "id": "V6",
+  "title": "The first wire recorded through the screens: the beneficiary's bank opens its record and receives, accepts, pays and notifies in Hieroglyphs, each step answered in the act",
+  "kind": "export",
+  "export": "asset-export.json",
+  "requireSigned": {
+    "affirmationArtifacts": 4
+  },
+  "expect": "PASS"
+}
