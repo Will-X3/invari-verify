@@ -94,6 +94,14 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v56 | Chain_Export_Completed: the beneficiary bank's record of the first production wire (`6b1714ee06c29b11778a7cba`) -- case V4's published head | `f0d3d44e58a6744b85ea8ba7550d493b8e0dd2571eb92395a3a3c1f1c537f826` | 2026-12-07 20:20:57 |
 | `entity::6af9fe44012241e79c3718bf` | v57 | Chain_Export_Completed: the first wire recorded through the screens (`6b173ec179eb744f1e189348`) -- case V6 | `c6c0cd4e31791e6b7afac6682dcdd9c27f32c12accf3e5c42695def35da3036e` | 2026-12-07 23:30:47 |
 | `entity::6af9fe44012241e79c3718bf` | v58 | Chain_Export_Completed: a firearm record opened from New record (`6b19f3efc9e5bbf95b2f4ba2`) -- case V7 | `63cadcfc12b08cfbfd0d87607a9a581258ae7fae93928b4465b35798fcd21774` | 2026-12-10 02:20:19 |
+| `entity::6af9fe44012241e79c3718bf` | v59 | Package_Affirmed: `b2b_transfer` 2.18.0 | `4d6565d8d364ff156abb4c65c97834140c91f6da1168b55ece5be55ec9c62b38` | 2026-12-10 21:49:05 |
+| `entity::6af9fe44012241e79c3718bf` | v60 | Package_Affirmed: `b2b_transfer` 2.19.0 | `a50d071ca3aceb75627a9b863d9210e72704fd9db59b9d4b564638d618ada1c4` | 2026-12-10 21:49:08 |
+| `entity::6af9fe44012241e79c3718bf` | v61 | Package_Affirmed: `b2b_transfer` 2.20.0 | `db1bb6d2fde5621044fc3df597def161e1eb61c77b3be75f96464c2ef91ad916` | 2026-12-10 21:49:10 |
+| `entity::6af9fe44012241e79c3718bf` | v62 | Package_Affirmed: `b2b_transfer` 2.21.0 | `30a6117dd71fc2496693c4a25616458485e9b41b09a5580f238c40d65a5f79bf` | 2026-12-10 21:49:11 |
+| `entity::6af9fe44012241e79c3718bf` | v63 | Package_Affirmed: `b2b_transfer` 2.22.0 | `845ab9b08366490db21c73c90ce654efe18e9d90cf10d754e8a62e04301b0c8a` | 2026-12-10 21:49:12 |
+| `entity::6af9fe44012241e79c3718bf` | v64 | package #0 1.47.0 admitted (platformHash `651f1461...`) -- admission rule A11: a business moves only onto an affirmed version | `b298021c1177448f56b52b32d371c248875ed4a8116f8d38618b86be7216781b` | 2026-12-10 21:59:53 |
+| `entity::6af9fe44012241e79c3718bf` | v65 | package #0 1.48.0 admitted (platformHash `95ea75c7...`) -- the platform's acts on a business granted by the package (HG-34) | `d7fe64f8e8aa3aede14f367dc0e3f1e30d19ee6fb5aec3de9ec30f9d9aa80207` | 2026-12-11 00:01:16 |
+| `entity::6af9fe44012241e79c3718bf` | v66 | package #0 1.49.0 admitted (platformHash `c951438a2b9e...`) -- the services acts retired (HG-37) | `39c7f4971a96bd6fd06d59bdf3d859e6c555c934e85f4ef8fc85d4069ee915b9` | 2026-12-11 17:21:23 |
 
 ## .Glyph files
 
