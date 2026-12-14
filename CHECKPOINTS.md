@@ -19,6 +19,8 @@ Git history timestamps every line in this file. Never edit a published row -- ad
 | V2 | `entity::6afa1a9d2e98d85fe889ddf3` | v8 (entry format 7, the export's own record) | `aa9535794803455f100b3f8afc3a2306e0af113c1c7fa4c87653dbf53e262158` | -- (accepted act; onboarding 2026-11-15) | After the export, with the evidence (2026-11-15) |
 | V6 | `6b173ec179eb744f1e189348` | v4 (entry format 9) | `00dcf9ca43714632ef71e5fb6bd0aedb1244314cb02db9fef639d095dac354b0` | -- (accepted act, 2026-12-07 23:21:39) | After the export, with the evidence (2026-12-07) |
 | V7 | `6b19f3efc9e5bbf95b2f4ba2` | v1 (entry format 9) | `5d96c1945903c854da383ed476f18441b9ed1c295dee452513ade643040aef7b` | -- (accepted act, 2026-12-10 00:35:59) | After the export, with the evidence (2026-12-09) |
+| V8 | `6afb76f3f3a5f5958e4bd55d` | v7 (entry format 9; v1-v5 on the manufacturer's book) | `5b7ca351a67056773884910cd4291186a61591a148432cb6bdb349a14a65cdb3` | -- (accepted act, 2026-12-11 18:10:46) | After the export, with the evidence (2026-12-14) |
+| V8 | `entity::6af9fe48f4d8955c393405be` | v40 (the export's own record) | `da7df4a2b5ed240c7e9ef796c0bd913252555aca5a9ae0de8244b51f2bc998ec` | -- (the export's own record, 2026-12-14 20:34:03) | After the export, with the evidence (2026-12-14) |
 
 M1-M6 are refusals from before this file existed, so their heads were published
 after the fact. From the next new refusal on, the head hash is added here at the
@@ -102,6 +104,18 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v64 | package #0 1.47.0 admitted (platformHash `651f1461...`) -- admission rule A11: a business moves only onto an affirmed version | `b298021c1177448f56b52b32d371c248875ed4a8116f8d38618b86be7216781b` | 2026-12-10 21:59:53 |
 | `entity::6af9fe44012241e79c3718bf` | v65 | package #0 1.48.0 admitted (platformHash `95ea75c7...`) -- the platform's acts on a business granted by the package (HG-34) | `d7fe64f8e8aa3aede14f367dc0e3f1e30d19ee6fb5aec3de9ec30f9d9aa80207` | 2026-12-11 00:01:16 |
 | `entity::6af9fe44012241e79c3718bf` | v66 | package #0 1.49.0 admitted (platformHash `c951438a2b9e...`) -- the services acts retired (HG-37) | `39c7f4971a96bd6fd06d59bdf3d859e6c555c934e85f4ef8fc85d4069ee915b9` | 2026-12-11 17:21:23 |
+| `entity::6af9fe44012241e79c3718bf` | v67 | package #0 1.50.0 admitted | `2838dac7d8d52d6e107bc58fdb29854885a19193d7a0b9812c8cabbc6d2f81df` | 2026-12-11 18:03:03 |
+| `entity::6af9fe44012241e79c3718bf` | v68 | package #0 1.51.0 admitted | `149986acdc41a60d9c19ec27305081020d1f4e1426569b56d1e8cd7639690773` | 2026-12-11 18:36:14 |
+| `entity::6af9fe44012241e79c3718bf` | v69 | package #0 1.52.0 admitted | `bfb110a6d55e042e114b8d2e21da660a7a3b077a5b81f1aacb1c6f2bcbaf2de5` | 2026-12-11 18:57:44 |
+| `entity::6af9fe44012241e79c3718bf` | v70 | package #0 1.53.0 admitted | `022136f9d96e43b5f119209096b727cfa8a45ce7c06272abedf0d16a5a793b5d` | 2026-12-11 20:01:43 |
+| `entity::6af9fe44012241e79c3718bf` | v71 | package #0 1.54.0 admitted (platformHash `ddb4b347...`) -- frame ABI 4: three segments, sealed | `92c700f81ad3edf7cc1c62d6cdf8434569eb846a375b7e233730feea75981a85` | 2026-12-13 18:39:23 |
+| `entity::6af9fe44012241e79c3718bf` | v72 | package #0 1.55.0 admitted -- a business's lifecycle read from its own chain; this version also added rows to the platform state table by mistake | `78f82e55d4afa3c73df07af5b96ad49093b9ca4fe9bb0133775ed561d39458c5` | 2026-12-13 19:18:23 |
+| `entity::6af9fe44012241e79c3718bf` | v73 | package #0 1.56.0 admitted (platformHash `6bdb8ca4...`) -- the platform state table restored | `530c5c8098eda5b9e993eb5dbfb6df4fa27fd8fc04fae0d9b2ad162912a903f2` | 2026-12-13 19:24:54 |
+| `entity::6af9fe44012241e79c3718bf` | v74 | package #0 1.57.0 admitted (platformHash `bbedea61...`) -- an AI actor: its identity, registered by the root holder, with no standing | `00cabff5f3241a4f2437b2b37a528074e6f8065c7b8a91d53c7c8121384d6425` | 2026-12-13 20:16:34 |
+| `entity::6af9fe44012241e79c3718bf` | v75 | AI_Actor_Registered: CLEO, `AI-728A84EC`, standing none -- registered by the root holder | `ffae328c6fa5d6a7696fad3a9f6eb26e0568e4978cb6656dd7c9d0c3b14c3e63` | 2026-12-13 20:16:36 |
+| `entity::6af9fe44012241e79c3718bf` | v76 | package #0 1.58.0 admitted (platformHash `d0a17c3e...`) -- mandates: the platform declares what an AI actor may be mandated to do | `265868592fbcbdf3ed4c4fcb0c5b496315770ed7b107af33a29f5b20109039dd` | 2026-12-13 20:54:52 |
+| `entity::6af9fe44012241e79c3718bf` | v77 | package #0 1.59.0 admitted (platformHash `09e2420a...`) -- held drafts: a person bound to the act affirms an AI actor's draft | `9632b25996056fdb8f23b915c5c3121b8e8089edfd51a10c24ff6e601f151463` | 2026-12-13 21:23:10 |
+| `entity::6af9fe44012241e79c3718bf` | v78 | package #0 1.60.0 admitted (platformHash `d4811f56...`) -- the mandates in force readable through the kernel's reader | `5b17294f0fb094f1ffac0f0880a171c8d150f2827cf9bb8e0b9e089e04141fac` | 2026-12-13 21:57:06 |
 
 ## .Glyph files
 

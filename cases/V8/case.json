@@ -1,0 +1,7 @@
+{
+  "id": "V8",
+  "title": "A firearm sold between two licensees through the screens: the dealer's book, the business's own chain and the transfers, exported by the dealer with its own export record",
+  "kind": "export",
+  "export": "asset-export.json",
+  "expect": "PASS"
+}

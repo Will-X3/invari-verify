@@ -91,6 +91,7 @@ Compare them before you trust any PASS.
 | [V4](cases/V4) | The first Fedwire wire in production: a second regulated domain, with no domain code -- the beneficiary's bank receives, accepts, pays and notifies, each step answered in the act by its officer under the bank's own Authority version; the kernel derives and discharges the Article 4A deadlines (entry format 9, `fedwire_transfer` 1.3.0) | 03, 05, 06 | PASS |
 | [V6](cases/V6) | The first wire recorded through the screens: the beneficiary's bank opens its record and receives, accepts, pays and notifies in the dashboard, each form drawn from the law's declarations and each step answered in the act; the kernel decides at commit (`fedwire_transfer` 1.3.0) | 03, 05, 06 | PASS |
 | [V7](cases/V7) | A firearm record opened from New record: the dealer's form drawn from the record-creation fields the law declares, the source and date of receipt judged at commit (`b2b_transfer` 2.20.0) | 03, 05, 06 | PASS |
+| [V8](cases/V8) | A firearm sold between two licensees end to end in the dashboard: the dealer's export -- its book, its own chain and the transfers -- the acquisition judged at commit under the dealer's own Authority version (`b2b_transfer` 2.22.0) | 03, 05, 06 | PASS |
 
 M cases are refused by the kernel: the evidence is a signed proposal, a receipt and
 the chain. R cases are refused by the workflow before anything reaches the kernel, so
