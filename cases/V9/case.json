@@ -1,0 +1,8 @@
+{
+  "id": "V9",
+  "title": "A bank exports its own book through the dashboard: Obsidian Credit Union's chain -- onboarding, four Authority versions, three payment orders under fedwire_transfer 1.3.0 and 1.5.0 with their deadlines, the in-act answers behind every act -- sealed with its own Chain_Export_Completed entry",
+  "kind": "export",
+  "export": "entity-export.json",
+  "requireSigned": { "affirmationArtifacts": 14 },
+  "expect": "PASS"
+}

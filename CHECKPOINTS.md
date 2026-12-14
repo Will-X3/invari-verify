@@ -21,6 +21,8 @@ Git history timestamps every line in this file. Never edit a published row -- ad
 | V7 | `6b19f3efc9e5bbf95b2f4ba2` | v1 (entry format 9) | `5d96c1945903c854da383ed476f18441b9ed1c295dee452513ade643040aef7b` | -- (accepted act, 2026-12-10 00:35:59) | After the export, with the evidence (2026-12-09) |
 | V8 | `6afb76f3f3a5f5958e4bd55d` | v7 (entry format 9; v1-v5 on the manufacturer's book) | `5b7ca351a67056773884910cd4291186a61591a148432cb6bdb349a14a65cdb3` | -- (accepted act, 2026-12-11 18:10:46) | After the export, with the evidence (2026-12-14) |
 | V8 | `entity::6af9fe48f4d8955c393405be` | v40 (the export's own record) | `da7df4a2b5ed240c7e9ef796c0bd913252555aca5a9ae0de8244b51f2bc998ec` | -- (the export's own record, 2026-12-14 20:34:03) | After the export, with the evidence (2026-12-14) |
+| V9 | `6b1714f806c29b11778a7dbc` | v2 (Obsidian's record of order c6455c97; entry format 9) | `fadc20eea81ee531d782ea42fcbad9afdfe2934540d3f3eec53e8e767a16c165` | -- (executed, 2026-12-13 20:35:10) | After the export, with the evidence (2026-12-14) |
+| V9 | `entity::6b14adf2f449111f75256f4c` | v9 (the export's own record) | `c0d6d6b405d990037372ed18c88bcfd6c210eb992abf6b87647a191cd8cff528` | -- (the export's own record, 2026-12-14 22:07:40) | After the export, with the evidence (2026-12-14) |
 
 M1-M6 are refusals from before this file existed, so their heads were published
 after the fact. From the next new refusal on, the head hash is added here at the

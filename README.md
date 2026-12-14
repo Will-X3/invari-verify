@@ -92,6 +92,7 @@ Compare them before you trust any PASS.
 | [V6](cases/V6) | The first wire recorded through the screens: the beneficiary's bank opens its record and receives, accepts, pays and notifies in the dashboard, each form drawn from the law's declarations and each step answered in the act; the kernel decides at commit (`fedwire_transfer` 1.3.0) | 03, 05, 06 | PASS |
 | [V7](cases/V7) | A firearm record opened from New record: the dealer's form drawn from the record-creation fields the law declares, the source and date of receipt judged at commit (`b2b_transfer` 2.20.0) | 03, 05, 06 | PASS |
 | [V8](cases/V8) | A firearm sold between two licensees end to end in the dashboard: the dealer's export -- its book, its own chain and the transfers -- the acquisition judged at commit under the dealer's own Authority version (`b2b_transfer` 2.22.0) | 03, 05, 06 | PASS |
+| [V9](cases/V9) | A bank exports its own book through the dashboard: Obsidian Credit Union's chain -- onboarding, four Authority versions, three payment orders under `fedwire_transfer` 1.3.0 and 1.5.0 with the deadlines the kernel set, and the bank officer's in-act answer behind every act -- sealed with its own export record | 03, 05, 06 | PASS |
 
 M cases are refused by the kernel: the evidence is a signed proposal, a receipt and
 the chain. R cases are refused by the workflow before anything reaches the kernel, so
