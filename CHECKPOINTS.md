@@ -23,6 +23,8 @@ Git history timestamps every line in this file. Never edit a published row -- ad
 | V8 | `entity::6af9fe48f4d8955c393405be` | v40 (the export's own record) | `da7df4a2b5ed240c7e9ef796c0bd913252555aca5a9ae0de8244b51f2bc998ec` | -- (the export's own record, 2026-12-14 20:34:03) | After the export, with the evidence (2026-12-14) |
 | V9 | `6b1714f806c29b11778a7dbc` | v2 (Obsidian's record of order c6455c97; entry format 9) | `fadc20eea81ee531d782ea42fcbad9afdfe2934540d3f3eec53e8e767a16c165` | -- (executed, 2026-12-13 20:35:10) | After the export, with the evidence (2026-12-14) |
 | V9 | `entity::6b14adf2f449111f75256f4c` | v9 (the export's own record) | `c0d6d6b405d990037372ed18c88bcfd6c210eb992abf6b87647a191cd8cff528` | -- (the export's own record, 2026-12-14 22:07:40) | After the export, with the evidence (2026-12-14) |
+| V10 | `6b217b9a6f9064619ca00d18` | v4 (Echelon's record of order ed2b052b; entry format 9) | `50961a6d48bcbae0dd29ea2fee84c5106d1a50938cb470ae65e44e812a2e0dc3` | -- (notified, drafted by AI-728A84EC, 2026-12-15 17:50:32) | After the export, with the evidence (2026-12-15) |
+| V10 | `entity::6b14a53450d5ecf26066a8a9` | v11 (the export's own record) | `b71588370de0633e99a3d8d4f0f9019947d9d2b4d86ba7685cd6b8d64efa4d65` | -- (the export's own record, 2026-12-15) | After the export, with the evidence (2026-12-15) |
 
 M1-M6 are refusals from before this file existed, so their heads were published
 after the fact. From the next new refusal on, the head hash is added here at the

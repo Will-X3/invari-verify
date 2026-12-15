@@ -1,0 +1,7 @@
+{
+  "id": "V10",
+  "title": "An order handed from one bank to another with nothing typed at the receiving bank: Echelon Bank's chain, with order ed2b052b received from Obsidian's execution, accepted on its payment date, paid before the duty's deadline and notified from a draft CLEO made and the bank's officer affirmed",
+  "kind": "export",
+  "export": "entity-export.json",
+  "expect": "PASS"
+}
