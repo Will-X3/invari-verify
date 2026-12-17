@@ -25,6 +25,11 @@ Git history timestamps every line in this file. Never edit a published row -- ad
 | V9 | `entity::6b14adf2f449111f75256f4c` | v9 (the export's own record) | `c0d6d6b405d990037372ed18c88bcfd6c210eb992abf6b87647a191cd8cff528` | -- (the export's own record, 2026-12-14 22:07:40) | After the export, with the evidence (2026-12-14) |
 | V10 | `6b217b9a6f9064619ca00d18` | v4 (Echelon's record of order ed2b052b; entry format 9) | `50961a6d48bcbae0dd29ea2fee84c5106d1a50938cb470ae65e44e812a2e0dc3` | -- (notified, drafted by AI-728A84EC, 2026-12-15 17:50:32) | After the export, with the evidence (2026-12-15) |
 | V10 | `entity::6b14a53450d5ecf26066a8a9` | v11 (the export's own record) | `b71588370de0633e99a3d8d4f0f9019947d9d2b4d86ba7685cd6b8d64efa4d65` | -- (the export's own record, 2026-12-15) | After the export, with the evidence (2026-12-15) |
+| V11 | `6b21a6fc47af19f399836775` | v1 (the request's own record; entry format 9) | `6583c965b3e88d76f4b01318a12aa6eea3569205a48ff7a886538b1e3a178e24` | -- (requested, drafted by AI-728A84EC, 2026-12-15 20:47:03) | After the export, with the evidence (2026-12-17) |
+| V11 | `6afb76f4f3a5f5958e4bd59e` | v7 (entry format 9; v1-v5 on the manufacturer's book, V12) | `5e3459050c1dc17b777dee234e9c00e68a43c102f0ad2ce60cb7bf99c6b09daa` | -- (acquired, 2026-12-15 20:48:53) | After the export, with the evidence (2026-12-17) |
+| V11 | `entity::6af9fe48f4d8955c393405be` | v43 (the export's own record) | `d306d62e5d13641081da8b4ab84bc19b1c35d959fe0fbcad3f4df5b0ba9ce19c` | -- (the export's own record, 2026-12-17 18:52:55) | After the export, with the evidence (2026-12-17) |
+| V12 | `6afb76f4f3a5f5958e4bd59e` | v5 (entry format 9) | `df4b49751f8445dac33611fb9280346825ccb0782aadb94781fcdc8891e83079` | -- (delivered, 2026-12-15 20:48:53) | After the export, with the evidence (2026-12-17) |
+| V12 | `entity::6af9fe46063dd3221f074eb3` | v22 (the export's own record) | `a486e290be7bbd3ae03cc5929d882897ba522a3d59c2359f7a4b0f785c5cb7e6` | -- (the export's own record, 2026-12-17 18:53:16) | After the export, with the evidence (2026-12-17) |
 
 M1-M6 are refusals from before this file existed, so their heads were published
 after the fact. From the next new refusal on, the head hash is added here at the

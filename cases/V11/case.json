@@ -1,0 +1,8 @@
+{
+  "id": "V11",
+  "title": "A firearm transfer requested from a draft CLEO made and the dealer's root holder affirmed: Horizon Ordinance's chain -- the request as its own record, opened by Transfer_Requested under b2b_transfer 2.23.0, then the firearm received from Ashe'Tech and acquired into the dealer's book",
+  "kind": "export",
+  "export": "entity-export.json",
+  "requireSigned": { "affirmationArtifacts": 4 },
+  "expect": "PASS"
+}

@@ -94,6 +94,8 @@ Compare them before you trust any PASS.
 | [V8](cases/V8) | A firearm sold between two licensees end to end in the dashboard: the dealer's export -- its book, its own chain and the transfers -- the acquisition judged at commit under the dealer's own Authority version (`b2b_transfer` 2.22.0) | 03, 05, 06 | PASS |
 | [V9](cases/V9) | A bank exports its own book through the dashboard: Obsidian Credit Union's chain -- onboarding, four Authority versions, three payment orders under `fedwire_transfer` 1.3.0 and 1.5.0 with the deadlines the kernel set, and the bank officer's in-act answer behind every act -- sealed with its own export record | 03, 05, 06 | PASS |
 | [V10](cases/V10) | An order handed from one bank to another under `fedwire_transfer` 1.7.0, nothing typed at the receiving bank: Echelon Bank's chain with order ed2b052b -- received from Obsidian's execution, accepted on its payment date, paid before the duty's deadline, notified from a draft CLEO made and the bank's officer affirmed | 01, 03, 05, 06, 07 | PASS |
+| [V11](cases/V11) | A firearm transfer requested from a draft CLEO made and the dealer's root holder affirmed (`b2b_transfer` 2.23.0): Horizon Ordinance's chain -- the request as its own record, then the firearm received and acquired | 01, 03, 05, 06, 07 | PASS |
+| [V12](cases/V12) | The same transfer on the manufacturer's book: Ashe'Tech's chain -- made, reserved for the request, shipped and delivered; its last entry is the one V11's first links to | 03, 05, 06 | PASS |
 
 M cases are refused by the kernel: the evidence is a signed proposal, a receipt and
 the chain. R cases are refused by the workflow before anything reaches the kernel, so

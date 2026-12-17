@@ -1,0 +1,8 @@
+{
+  "id": "V12",
+  "title": "The same transfer from the other side: Ashe'Tech Manufacturing's chain -- the firearm it made, reserved for Horizon's request, handed to a carrier, shipped and delivered",
+  "kind": "export",
+  "export": "entity-export.json",
+  "requireSigned": { "affirmationArtifacts": 4 },
+  "expect": "PASS"
+}
