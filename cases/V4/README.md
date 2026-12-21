@@ -1,6 +1,6 @@
-# V4 -- The first Fedwire wire in production
+# V4 -- The first Fedwire wire on the development platform
 
-A $250,000 funds transfer through the Fedwire Funds Service, recorded on the production
+A $250,000 funds transfer through the Fedwire Funds Service, recorded on the development
 platform on 7 December 2026 by two banks onboarded through the dashboard: Echelon Bank
 (a national bank, the sender's bank) and Obsidian Credit Union (a federal credit union,
 the beneficiary's bank). Synthetic businesses; real platform, real keys. This is the

@@ -40,7 +40,7 @@ Case numbers M4 and M5 are reserved: M4 waits on a fix to entity-chain export, a
 
 ## Platform chain
 
-Invari's own chain (production, invari_v5): its genesis -- the declaration of the admission
+Invari's own chain (development, invari_v5): its genesis -- the declaration of the admission
 rules, the signing key and the first governor -- and each version of the platform's own
 package (package #0) admitted on it. A later export of the platform chain must contain
 these entries unchanged. Published 2026-11-16; rows are only ever added.
@@ -102,7 +102,7 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v53 | Package_Affirmed: `fedwire_transfer` 1.3.0 | `dcc2b3bc3275c46ef5cf363edba97b35d56a845aef3018c97208254b6e680ca4` | 2026-12-06 00:30:40 |
 | `entity::6af9fe44012241e79c3718bf` | v54 | Package_Affirmed: `b2b_transfer` 2.17.0 | `3fd0e2ad07ff98717a803c86b7166062505f3f821dd9370104bff16dc722f508` | 2026-12-06 00:30:42 |
 | `entity::6af9fe44012241e79c3718bf` | v55 | Package_Affirmed: `fedwire_transfer` 1.4.0 | `9b2b9a96d59d5046bf74038810d6dddd9d604fa86464e3dc8c9b30b5a8ec6e87` | 2026-12-06 00:55:26 |
-| `entity::6af9fe44012241e79c3718bf` | v56 | Chain_Export_Completed: the beneficiary bank's record of the first production wire (`6b1714ee06c29b11778a7cba`) -- case V4's published head | `f0d3d44e58a6744b85ea8ba7550d493b8e0dd2571eb92395a3a3c1f1c537f826` | 2026-12-07 20:20:57 |
+| `entity::6af9fe44012241e79c3718bf` | v56 | Chain_Export_Completed: the beneficiary bank's record of the first live wire (`6b1714ee06c29b11778a7cba`) -- case V4's published head | `f0d3d44e58a6744b85ea8ba7550d493b8e0dd2571eb92395a3a3c1f1c537f826` | 2026-12-07 20:20:57 |
 | `entity::6af9fe44012241e79c3718bf` | v57 | Chain_Export_Completed: the first wire recorded through the screens (`6b173ec179eb744f1e189348`) -- case V6 | `c6c0cd4e31791e6b7afac6682dcdd9c27f32c12accf3e5c42695def35da3036e` | 2026-12-07 23:30:47 |
 | `entity::6af9fe44012241e79c3718bf` | v58 | Chain_Export_Completed: a firearm record opened from New record (`6b19f3efc9e5bbf95b2f4ba2`) -- case V7 | `63cadcfc12b08cfbfd0d87607a9a581258ae7fae93928b4465b35798fcd21774` | 2026-12-10 02:20:19 |
 | `entity::6af9fe44012241e79c3718bf` | v59 | Package_Affirmed: `b2b_transfer` 2.18.0 | `4d6565d8d364ff156abb4c65c97834140c91f6da1168b55ece5be55ec9c62b38` | 2026-12-10 21:49:05 |
@@ -125,6 +125,8 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v76 | package #0 1.58.0 admitted (platformHash `d0a17c3e...`) -- mandates: the platform declares what an AI actor may be mandated to do | `265868592fbcbdf3ed4c4fcb0c5b496315770ed7b107af33a29f5b20109039dd` | 2026-12-13 20:54:52 |
 | `entity::6af9fe44012241e79c3718bf` | v77 | package #0 1.59.0 admitted (platformHash `09e2420a...`) -- held drafts: a person bound to the act affirms an AI actor's draft | `9632b25996056fdb8f23b915c5c3121b8e8089edfd51a10c24ff6e601f151463` | 2026-12-13 21:23:10 |
 | `entity::6af9fe44012241e79c3718bf` | v78 | package #0 1.60.0 admitted (platformHash `d4811f56...`) -- the mandates in force readable through the kernel's reader | `5b17294f0fb094f1ffac0f0880a171c8d150f2827cf9bb8e0b9e089e04141fac` | 2026-12-13 21:57:06 |
+| `entity::6af9fe44012241e79c3718bf` | v104 | Chain_Export_Completed: a data subject's own book (`entity::6b28b843912d9e771cc4a67c`), the third domain -- case V13 | `1fcb92a3fe7e05ce8ee0c6834f0379cb9979ebff86f7f8d7891df648f0fd8ea5` | 2026-12-21 23:16:53 |
+| `entity::6af9fe44012241e79c3718bf` | v105 | Chain_Export_Completed: an AI company's book (`entity::6b28b3a5cbdb70a78269c158`), the third domain -- case V14 | `a1ff6e8d58b78c22b08402601f80fb7261821efc71d010157d6c880006e4ec76` | 2026-12-21 23:17:02 |
 
 ## .Glyph files
 
