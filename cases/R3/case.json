@@ -1,0 +1,13 @@
+{
+  "id": "R3",
+  "kind": "record",
+  "title": "An AI company training on a person's data after she withdrew her consent",
+  "refusal": "glyph.commitments",
+  "laws": [
+    2
+  ],
+  "recordId": "6b29ae0783de902ed6321499",
+  "refusedAt": "2026-12-21T22:53:59Z",
+  "record": "refusal-record.json",
+  "expect": "PASS"
+}

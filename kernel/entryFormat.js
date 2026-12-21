@@ -75,7 +75,8 @@ const COMMITMENT_OP_KEYS_V9 = Object.freeze({
   CURE: Object.freeze(["as,id,op"]),
 });
 const ENDINGS = Object.freeze({
-  END: Object.freeze(["DISCHARGED", "SPENT", "EXCUSED", "BREACHED", "EXPIRED"]),
+  // REVOKED: grammar 1.14.0, a MAY ended unused.
+  END: Object.freeze(["DISCHARGED", "SPENT", "EXCUSED", "REVOKED", "BREACHED", "EXPIRED"]),
   CURE: Object.freeze(["DISCHARGED", "EXCUSED"]),
 });
 const PLATFORM_POLICY_MODES = Object.freeze(["PACKAGE", "CODE_PRE_PACKAGE"]);

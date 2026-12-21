@@ -1,0 +1,10 @@
+{
+  "id": "V13",
+  "title": "A person's own data book: Sarah Connor's chain -- two units of her data, each licensed to an AI company; on one she consents to training, on the other she consents and withdraws",
+  "kind": "export",
+  "export": "entity-export.json",
+  "requireSigned": {
+    "affirmationArtifacts": 12
+  },
+  "expect": "PASS"
+}

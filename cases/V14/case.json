@@ -1,0 +1,10 @@
+{
+  "id": "V14",
+  "title": "The AI company's side: Skynet Cyberdyne Systems' chain -- its people bound under the law, the one training it recorded on Sarah Connor's unit, and the two acts the kernel refused it",
+  "kind": "export",
+  "export": "entity-export.json",
+  "requireSigned": {
+    "affirmationArtifacts": 8
+  },
+  "expect": "PASS"
+}

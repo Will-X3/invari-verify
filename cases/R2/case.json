@@ -1,0 +1,13 @@
+{
+  "id": "R2",
+  "kind": "record",
+  "title": "An AI company recording consent to train on a person's data, for itself",
+  "refusal": "AUTHORITY_EVENT_NOT_APPLICABLE",
+  "laws": [
+    3
+  ],
+  "recordId": "6b29aa8bf9eff0cbf616c957",
+  "refusedAt": "2026-12-21T22:39:07Z",
+  "record": "refusal-record.json",
+  "expect": "PASS"
+}

@@ -1,0 +1,84 @@
+{
+  "_id": {
+    "$oid": "6b29ae0783de902ed6321499"
+  },
+  "receiptId": "rcpt_d97c46f3ebf84568aa7bc89977a8906d",
+  "assetId": "6b298f1ebf78ae63639702bd",
+  "coreBookInstanceId": {
+    "$oid": "6b28b3a5cbdb70a78269c159"
+  },
+  "domain": "ai",
+  "tenantContext": {
+    "type": "AICompany",
+    "tenantId": {
+      "$oid": "6b28b3a5cbdb70a78269c158"
+    }
+  },
+  "attemptedEventType": "Data_Trained_On",
+  "attemptedMetadata": {
+    "hduId": "5192fa16-60c0-4026-8910-2b221945888e",
+    "modelId": "skynet-image",
+    "modelVersion": "1.0.0"
+  },
+  "actor": {
+    "actorId": {
+      "$oid": "6b28ba11e18972687fed837f"
+    },
+    "actorInvariId": "INV-5BB6B102",
+    "actorType": "Human",
+    "actionRole": "Entity_Employee"
+  },
+  "enforcementPhase": "VALIDATE_BEFORE_WRITE",
+  "nNodeRef": null,
+  "natureBundleHash": null,
+  "policyBundleHash": null,
+  "capability": "glyph.commitments",
+  "policyVersion": "1.11.0",
+  "policyHash": "36deb3822fec3c7c7f68fbeb374875fefd0bd220c68a3f34995e4ea2155e8a6a",
+  "outcome": "BLOCKED",
+  "severity": "HIGH",
+  "reasonCode": "glyph.commitments",
+  "message": "GLYPH_COMMITMENT COMMITMENT_NOT_OPEN: Data_Trained_On ends c.train, which has already ended (GDPR Art. 5(1)(e))",
+  "previousStateSnapshot": {
+    "referenceOnly": true,
+    "otherLicensee": true,
+    "version": 4,
+    "entryHash": "1f6a440044a2feef7743a3b42eb65d3bbd7e49f6f899a13d56976422206ad05c"
+  },
+  "attemptedStateSnapshot": {
+    "eventType": "Data_Trained_On",
+    "assetId": "6b298f1ebf78ae63639702bd"
+  },
+  "partialPolicyTrace": [
+    {
+      "capability": "glyph.roles",
+      "phase": "glyphRoles",
+      "result": "PASSED",
+      "error": "roles acquired, originated, shipped bound through BOUND_VERSION (ai)",
+      "_id": {
+        "$oid": "6b29ae0783de902ed632149a"
+      }
+    },
+    {
+      "capability": "glyph.commitments",
+      "phase": "normalizeEvent",
+      "result": "FAILED",
+      "error": "GLYPH_COMMITMENT COMMITMENT_NOT_OPEN: Data_Trained_On ends c.train, which has already ended (GDPR Art. 5(1)(e))",
+      "_id": {
+        "$oid": "6b29ae0783de902ed632149b"
+      }
+    }
+  ],
+  "assetSequenceNumber": 2,
+  "previousAssetEntryHash": "901131ba69d3dcdd79650a64ba0f9a2af7eb2945c306cc18c4b0ebc141eaa79c",
+  "actorSequenceNumber": 2,
+  "previousActorEntryHash": "901131ba69d3dcdd79650a64ba0f9a2af7eb2945c306cc18c4b0ebc141eaa79c",
+  "sealFormatVersion": 2,
+  "signingKeyId": "k-2026-09",
+  "createdAt": {
+    "$date": "2026-12-21T22:53:59.775Z"
+  },
+  "isImmutable": true,
+  "entryHash": "06df17f58a90d59bb207a19427a20b7c5759e40f17eebbcf47c7d8cf06a3233c",
+  "entrySignature": "r/fZsWGHoxPRFvM/X02lHNG0ySkjQ64/9D+kKtegOikn2PZPssXq2c2kcO8n6Xk1TYnYAsmX/9evNdbi2qWrDQ=="
+}

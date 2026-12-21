@@ -77,6 +77,8 @@ Compare them before you trust any PASS.
 | [M3](cases/M3) | A sale to a customer without an executed Form 4473 (27 CFR 478.124) | 04, 07 | PASS |
 | [M6](cases/M6) | Acquiring a firearm already in the licensee's inventory (`DUPLICATE_ACQUISITION`) | 08 Composition Cannot Manufacture Authority | PASS |
 | [R1](cases/R1) | Receiving a transfer already completed -- a workflow refusal, recorded and signed (`TRANSFER_RECEIVE_REFUSED`) | 06 | PASS |
+| [R2](cases/R2) | An AI company recording consent to train on a person's data, for itself -- refused by the law, recorded and signed (`AUTHORITY_EVENT_NOT_APPLICABLE`) | 03 | PASS |
+| [R3](cases/R3) | An AI company training on a person's data after she withdrew her consent -- refused by the kernel, recorded and signed (`COMMITMENT_NOT_OPEN`) | 02 | PASS |
 | [T1](cases/T1) | M1 with one sealed field edited -- a tamper test | 06 | **FAIL** |
 | [T2](cases/T2) | R1 with its signed message edited -- a tamper test | 06 | **FAIL** |
 | [T3](cases/T3) | A1 with one affirmation's prompt rewritten and every root recomputed -- a tamper test | -- | **FAIL** |
@@ -96,6 +98,8 @@ Compare them before you trust any PASS.
 | [V10](cases/V10) | An order handed from one bank to another under `fedwire_transfer` 1.7.0, nothing typed at the receiving bank: Echelon Bank's chain with order ed2b052b -- received from Obsidian's execution, accepted on its payment date, paid before the duty's deadline, notified from a draft CLEO made and the bank's officer affirmed | 01, 03, 05, 06, 07 | PASS |
 | [V11](cases/V11) | A firearm transfer requested from a draft CLEO made and the dealer's root holder affirmed (`b2b_transfer` 2.23.0): Horizon Ordinance's chain -- the request as its own record, then the firearm received and acquired | 01, 03, 05, 06, 07 | PASS |
 | [V12](cases/V12) | The same transfer on the manufacturer's book: Ashe'Tech's chain -- made, reserved for the request, shipped and delivered; its last entry is the one V11's first links to | 03, 05, 06 | PASS |
+| [V13](cases/V13) | A person's own data book under the GDPR: Sarah Connor's chain -- two units licensed to an AI company; consent spent by one training on one, consent withdrawn on the other (`ai_governance`) | 02, 05, 06 | PASS |
+| [V14](cases/V14) | The AI company's book: Skynet Cyberdyne Systems' chain -- its people bound under the law, its one training (v5, joining V13's unit 1 at v4), and the two refusals R2 and R3 | 03, 05, 06 | PASS |
 
 M cases are refused by the kernel: the evidence is a signed proposal, a receipt and
 the chain. R cases are refused by the workflow before anything reaches the kernel, so

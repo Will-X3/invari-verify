@@ -1,0 +1,61 @@
+{
+  "_id": {
+    "$oid": "6b29aa8bf9eff0cbf616c957"
+  },
+  "receiptId": "rcpt_057b6c645fe7445ea994a4a331919c17",
+  "assetId": "6b298f1ebf78ae63639702bd",
+  "coreBookInstanceId": {
+    "$oid": "6b28b3a5cbdb70a78269c159"
+  },
+  "domain": "ai",
+  "tenantContext": {
+    "type": "AICompany",
+    "tenantId": {
+      "$oid": "6b28b3a5cbdb70a78269c158"
+    }
+  },
+  "attemptedEventType": "Training_Licensed",
+  "attemptedMetadata": {
+    "hduId": "5192fa16-60c0-4026-8910-2b221945888e",
+    "controller": {
+      "entityId": "6b28b3a5cbdb70a78269c158",
+      "entityType": "AICompany"
+    },
+    "retentionEnd": "2027-03-31"
+  },
+  "actor": {
+    "actorId": {
+      "$oid": "6b28ba11e18972687fed837f"
+    },
+    "actorInvariId": "INV-5BB6B102",
+    "actorType": "Human",
+    "actionRole": "Entity_Employee"
+  },
+  "enforcementPhase": "ACTOR_AUTHORITY",
+  "nNodeRef": null,
+  "natureBundleHash": null,
+  "policyBundleHash": null,
+  "outcome": "REJECTED",
+  "severity": "HIGH",
+  "reasonCode": "AUTHORITY_EVENT_NOT_APPLICABLE",
+  "message": "Training_Licensed is not an event business 6b28b3a5cbdb70a78269c158 records: its licence (CONTROLLER) is not one ai_governance@1.0.1 assigns it to",
+  "previousStateSnapshot": {
+    "referenceOnly": true,
+    "otherLicensee": true,
+    "version": 2,
+    "entryHash": "47fadd67a1454961d744de9f2d6cca60e9c88b7d77966f556ba994707eb2d40e"
+  },
+  "partialPolicyTrace": [],
+  "assetSequenceNumber": 1,
+  "previousAssetEntryHash": null,
+  "actorSequenceNumber": 1,
+  "previousActorEntryHash": null,
+  "sealFormatVersion": 2,
+  "signingKeyId": "k-2026-09",
+  "createdAt": {
+    "$date": "2026-12-21T22:39:07.259Z"
+  },
+  "isImmutable": true,
+  "entryHash": "901131ba69d3dcdd79650a64ba0f9a2af7eb2945c306cc18c4b0ebc141eaa79c",
+  "entrySignature": "vrUT4DPc7bS07p/FYsErh9uIbtdKUQd+yVc3jFEPBPkKg582Z2tDP9eFwucmBJo44ZPD0kSoEIXQ8RxWODphBA=="
+}
