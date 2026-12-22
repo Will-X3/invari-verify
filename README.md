@@ -213,3 +213,11 @@ kernel/            the verifier source -- canonicalize.js, seal.js, entryFormat.
 cases/<ID>/        README.md, case.json, asset-export.json, receipt-<id>.json
                    (R cases: README.md, case.json, refusal-record.json)
 ```
+
+## Published chain heads
+
+Once a day Invari publishes one signed hash over the head of every chain it keeps -- the ledger's and the refusal records' -- in `heads/<date>.json`. It names no chain, so it reveals no business's activity; but if a chain's newest entry were removed, or a chain vanished, the root would no longer match the record. Each file also names the previous one, so a day cannot be dropped quietly.
+
+    node verify-heads.js
+
+Checks every file's hash and Invari's signature with `public-keys.json` alone, and that the files form an unbroken chain.
