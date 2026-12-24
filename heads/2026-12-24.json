@@ -1,0 +1,17 @@
+{
+  "body": {
+    "format": "invari.chain-heads.v1",
+    "at": "2026-12-24T20:10:42.352Z",
+    "database": "invari_v5",
+    "counts": {
+      "ledger": 131,
+      "refusals": 10
+    },
+    "root": "ec2897e0bd65b50681485096dd265db92229ba9e152c3a5b51b444b4885b2aaf",
+    "previousRoot": "92db79e79ad982cf5dc3777432c313871ad29c4f55223cc11930780bce9a7558",
+    "previousAt": "2026-12-22T23:17:09.567Z",
+    "signingKeyId": "k-2026-09"
+  },
+  "hash": "1cd5110186496ed00228a925c4f00451aa8d69f7062b72bf757971b601525080",
+  "signature": "0Hqpku4y/R6sP70nd4KABhXbbXIZxZNr8ae+G1xtIhfgMH5LpL5QiZf536FjRTeSjmRLU8eEiWsdqp/5yiqJBA=="
+}
