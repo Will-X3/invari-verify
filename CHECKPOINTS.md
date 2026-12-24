@@ -127,6 +127,7 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v78 | package #0 1.60.0 admitted (platformHash `d4811f56...`) -- the mandates in force readable through the kernel's reader | `5b17294f0fb094f1ffac0f0880a171c8d150f2827cf9bb8e0b9e089e04141fac` | 2026-12-13 21:57:06 |
 | `entity::6af9fe44012241e79c3718bf` | v104 | Chain_Export_Completed: a data subject's own book (`entity::6b28b843912d9e771cc4a67c`), the third domain -- case V13 | `1fcb92a3fe7e05ce8ee0c6834f0379cb9979ebff86f7f8d7891df648f0fd8ea5` | 2026-12-21 23:16:53 |
 | `entity::6af9fe44012241e79c3718bf` | v105 | Chain_Export_Completed: an AI company's book (`entity::6b28b3a5cbdb70a78269c158`), the third domain -- case V14 | `a1ff6e8d58b78c22b08402601f80fb7261821efc71d010157d6c880006e4ec76` | 2026-12-21 23:17:02 |
+| `entity::6af9fe44012241e79c3718bf` | v106 | package #0 1.71.0 admitted (platformHash `a13e0a11...`) -- one judge: the order a proposal is judged in is pinned (`kernel/judge.js`, admission rules 1.57.0) | `c3f61f097dac0629cf25b413894b9c25c434a18c353d1b4d661afdc5674f8077` | 2026-12-24 19:59:08 |
 
 ## .Glyph files
 
