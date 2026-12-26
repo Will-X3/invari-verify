@@ -1,4 +1,4 @@
-# Published chain heads
+﻿# Published chain heads
 
 Each case's verifier compares the chain head against the value recorded here
 (`--expect-head`). A head hash published **before** an export is the defence against
@@ -128,6 +128,7 @@ these entries unchanged. Published 2026-11-16; rows are only ever added.
 | `entity::6af9fe44012241e79c3718bf` | v104 | Chain_Export_Completed: a data subject's own book (`entity::6b28b843912d9e771cc4a67c`), the third domain -- case V13 | `1fcb92a3fe7e05ce8ee0c6834f0379cb9979ebff86f7f8d7891df648f0fd8ea5` | 2026-12-21 23:16:53 |
 | `entity::6af9fe44012241e79c3718bf` | v105 | Chain_Export_Completed: an AI company's book (`entity::6b28b3a5cbdb70a78269c158`), the third domain -- case V14 | `a1ff6e8d58b78c22b08402601f80fb7261821efc71d010157d6c880006e4ec76` | 2026-12-21 23:17:02 |
 | `entity::6af9fe44012241e79c3718bf` | v106 | package #0 1.71.0 admitted (platformHash `a13e0a11...`) -- one judge: the order a proposal is judged in is pinned (`kernel/judge.js`, admission rules 1.57.0) | `c3f61f097dac0629cf25b413894b9c25c434a18c353d1b4d661afdc5674f8077` | 2026-12-24 19:59:08 |
+| `entity::6af9fe44012241e79c3718bf` | v107 | package #0 1.72.0 admitted (platformHash `5b2484ba...`) -- grammar 1.17.0, the MODEL basis: a law package's own record model, labelled, never the regulation's | `83a02ef0dff8367d1bc7e2c649f02e71784a50855f8e0abf9a90b08500a1de8c` | 2026-12-26 21:14:26 |
 
 ## .Glyph files
 
