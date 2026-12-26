@@ -1,4 +1,4 @@
-﻿# Published chain heads
+# Published chain heads
 
 Each case's verifier compares the chain head against the value recorded here
 (`--expect-head`). A head hash published **before** an export is the defence against
